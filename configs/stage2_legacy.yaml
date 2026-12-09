@@ -1,0 +1,9 @@
+# Settings of the original analysis (Gyakobo/STEVE @ c18cd2d), reproduced in stage 2
+beam_code: 64157          # up-B beam
+altitudes_km: [240, 275]  # gate nearest each
+species: O+               # Fits/Errors index 0
+quality_mask: ti_below_dti
+delta_sigmas: 3.5         # peakdet step = 3.5 x whole-experiment sample std
+peak_time: t_start        # original stored the start of the integration
+years: [2014, 2015, 2016]
+input_list: data/metadata/pfisr_original_inputs.txt

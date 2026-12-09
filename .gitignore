@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+legacy/
+data/raw/
+data/processed/
+*.part
