@@ -2,7 +2,7 @@
 
 Run on a machine with network access to the archives:
 
-  # original route: the 767 files the 2022-2023 analysis used
+  # original route: the 836 files behind the 2023 peak tables
   python src/data_acquisition.py amisr --limit 1          # try one file first
   python src/data_acquisition.py amisr --all
 
@@ -30,7 +30,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data" / "metadata" / "manifest.csv"
-ORIGINAL_LIST = ROOT / "data" / "metadata" / "pfisr_original_inputs.txt"
+# 767 files of the final list + 69 used only for the 275 km table (docs/decisions.md)
+ORIGINAL_LIST = ROOT / "data" / "metadata" / "pfisr_stage2_inputs.txt"
 AMISR_URL = "https://data.amisr.com/database/dbase_site_media/PFISR/Experiments/{exp}/DataFiles/{name}"
 MADRIGAL_URL = "https://isr.sri.com/madrigal/"
 FIELDS = ["file", "source", "url", "status", "detail", "bytes", "sha256", "fetched_utc"]

@@ -21,6 +21,9 @@ Every methodological choice, in order, with its reason. Changes after the 2016 h
 - **2026-12-08. Original detector ported unchanged** (`src/legacy_detection.py`), quirks behind flags whose defaults match the original, so stage 2 tests reproduction rather than an improved method.
 - **2026-12-08. Development years 2014–2015, hold-out 2016**, split by experiment. 2016 is not opened for stages 3–6.
 
+- **2026-12-08. Archived spreadsheets are treated as unverified.** All analysis inputs are downloaded again from the archive; the repo's `.xlsx` files serve only as a comparison target in stage 2, and audit numbers taken from them are labelled "as archived". Git shows each spreadsheet committed once (2023-04-14 to 2023-05-30) and never changed afterwards. It cannot show edits made before commit, or rows appended by reruns (the output workbook was opened and appended to).
+- **2026-12-08. Stage 2 downloads 836 files** (`data/metadata/pfisr_stage2_inputs.txt`): the final 767-file list plus 69 files that appear only in the 275 km table. The 240 km table matches the final list exactly; the 275 km table (546 files) was built from earlier versions of `inputfile.txt`, which changed 11 times between 2022-08 and 2023-05. Its 69 extra files are listed in `pfisr_275km_only_inputs.txt`. From stage 3 on, both altitudes come from one run over one fixed list.
+
 ## Findings during porting
 
 - **The original rule cannot fire on short experiments.** For one spike of height h on a flat series of n samples, σ = h/√n, so the spike's prominence h exceeds 3.5σ only when √n > 3.5, that is n ≥ 13 valid samples, whatever h is. Short files contribute zero peaks by construction, and detection sensitivity depends on experiment length. Stage 2 records the number of valid samples per file.

@@ -57,6 +57,8 @@ python experiments/01_legacy_rerun.py --raw data/raw/amisr --alt 275 \
 
 ## Data
 
+All inputs are downloaded again from the archives. The spreadsheets in the original repo are used only as a comparison target, never as data.
+
 - PFISR long-pulse fitted files: SRI International / AMISR ([data.amisr.com](https://data.amisr.com)), also via the [Madrigal database](https://isr.sri.com/madrigal/). PFISR is operated by SRI International for the NSF.
 - Swarm: ESA. SuperDARN: the SuperDARN network (acknowledgement text to be added with the data).
 
