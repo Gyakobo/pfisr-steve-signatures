@@ -1,4 +1,4 @@
-# steve-ml-research
+# pfisr-steve-signatures
 
 Which radar signatures mark STEVE/SAID conditions over Poker Flat? A reproducible re-examination of PFISR ion-temperature enhancements (2014–2016), combined with SuperDARN flow data and checked against independent optical event labels.
 
