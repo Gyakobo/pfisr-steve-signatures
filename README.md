@@ -50,6 +50,11 @@ python experiments/00_legacy_audit.py --legacy legacy/STEVE
 python src/data_acquisition.py amisr --limit 1
 python src/data_acquisition.py amisr --all
 
+# stage 1b: screen files with the coded validity rules
+python experiments/02_screen_files.py --raw data/raw/amisr
+python src/data_acquisition.py amisr --all --screen-only \
+    --list data/metadata/pfisr_dropped_2014_2016.txt   # validate against manual rejects
+
 # stage 2: rerun the original detector and compare
 python experiments/01_legacy_rerun.py --raw data/raw/amisr --alt 275 \
     --legacy legacy/STEVE/New_API/excel_files/Dataset_2014-2016.xlsx

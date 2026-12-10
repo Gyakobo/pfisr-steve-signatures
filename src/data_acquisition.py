@@ -103,15 +103,48 @@ def cmd_amisr(a):
     if not a.all:
         names = names[: a.limit]
     out = Path(a.out)
+    if a.screen_only:
+        # download, screen, record, delete: checks the rules without keeping the file
+        from file_screening import screen_file
+        out = out.parent / "_screen_tmp"
+        done = set()
+        if Path(a.screen_out).exists():
+            done = set(pd_read_files(a.screen_out))
+        names = [n for n in names if n not in done]
     out.mkdir(parents=True, exist_ok=True)
     failed = 0
     for i, n in enumerate(names, 1):
         row = fetch_amisr(n, out, retries=a.retries)
+        if a.screen_only and row["status"] in ("ok", "present"):
+            append_row(a.screen_out, screen_file(out / n))
+            (out / n).unlink()
+            row["status"] = "screened_deleted"
         log(row)
         failed += row["status"] == "failed"
         print(f"[{i}/{len(names)}] {n}: {row['status']} {row.get('detail', '')}", flush=True)
     print(f"done: {len(names) - failed} ok/present, {failed} failed (see {MANIFEST})")
     return 1 if failed else 0
+
+
+def pd_read_files(path):
+    with open(path, newline="") as f:
+        return [r["file"] for r in csv.DictReader(f)]
+
+
+def append_row(path, row):
+    """Append one screening row; the header is fixed by the first row written."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        with open(path, newline="") as f:
+            fields = next(csv.reader(f))
+    else:
+        fields = list(row)
+    with open(path, "a", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        if f.tell() == 0:
+            w.writeheader()
+        w.writerow(row)
 
 
 def madrigal():
@@ -167,6 +200,9 @@ def main(argv=None):
     s.add_argument("--list", default=str(ORIGINAL_LIST))
     s.add_argument("--out", default=str(ROOT / "data" / "raw" / "amisr"))
     s.add_argument("--retries", type=int, default=5, help="retries per file on timeouts and 5xx")
+    s.add_argument("--screen-only", action="store_true",
+                   help="screen each file with file_screening.py, record the result, delete the file")
+    s.add_argument("--screen-out", default=str(ROOT / "results" / "file_screening_dropped.csv"))
     g = s.add_mutually_exclusive_group(required=True)
     g.add_argument("--limit", type=int)
     g.add_argument("--all", action="store_true")

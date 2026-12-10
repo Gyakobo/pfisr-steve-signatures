@@ -14,10 +14,11 @@ class Flaky(BaseHTTPRequestHandler):
     def do_GET(self):
         code = Flaky.plan.pop(0) if Flaky.plan else 200
         self.send_response(code)
-        self.send_header("Content-Length", str(len(BODY) if code == 200 else 0))
+        body = globals()["BODY"]
+        self.send_header("Content-Length", str(len(body) if code == 200 else 0))
         self.end_headers()
         if code == 200:
-            self.wfile.write(BODY)
+            self.wfile.write(body)
 
     def log_message(self, *a):
         pass
