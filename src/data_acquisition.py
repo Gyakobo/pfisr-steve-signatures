@@ -22,6 +22,7 @@ import csv
 import datetime as dt
 import hashlib
 import os
+import shutil
 import sys
 import time
 import urllib.error
@@ -34,6 +35,7 @@ MANIFEST = ROOT / "data" / "metadata" / "manifest.csv"
 ORIGINAL_LIST = ROOT / "data" / "metadata" / "pfisr_stage2_inputs.txt"
 AMISR_URL = "https://data.amisr.com/database/dbase_site_media/PFISR/Experiments/{exp}/DataFiles/{name}"
 MADRIGAL_URL = "https://isr.sri.com/madrigal/"
+RETRY_BASE_S = 30
 FIELDS = ["file", "source", "url", "status", "detail", "bytes", "sha256", "fetched_utc"]
 
 
@@ -59,29 +61,41 @@ def now():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
 
-def fetch_amisr(name, out_dir, retries=1):
+def fetch_amisr(name, out_dir, retries=5, timeout=120):
+    """Download one file. Retries timeouts and server errors (5xx) with
+    backoff of 30, 60, 120, 240, ... s; gives up at once on 403/404."""
     url = AMISR_URL.format(exp=name.split("_")[0], name=name)
     dest = out_dir / name
     if dest.exists():
         return {"file": name, "source": "amisr", "url": url, "status": "present",
                 "bytes": dest.stat().st_size, "sha256": sha256(dest), "fetched_utc": now()}
     tmp = dest.with_suffix(dest.suffix + ".part")
+    detail = ""
     for attempt in range(retries + 1):
         try:
-            urllib.request.urlretrieve(url, tmp)
+            with urllib.request.urlopen(url, timeout=timeout) as r, open(tmp, "wb") as f:
+                expected = r.headers.get("Content-Length")
+                shutil.copyfileobj(r, f, 1 << 20)
+            got = tmp.stat().st_size
+            if expected is not None and got != int(expected):
+                raise OSError(f"truncated: {got} of {expected} bytes")
             tmp.rename(dest)
             return {"file": name, "source": "amisr", "url": url, "status": "ok",
-                    "bytes": dest.stat().st_size, "sha256": sha256(dest), "fetched_utc": now()}
+                    "detail": f"attempt {attempt + 1}", "bytes": got,
+                    "sha256": sha256(dest), "fetched_utc": now()}
         except urllib.error.HTTPError as e:
             detail = f"HTTP {e.code}"
             if e.code in (403, 404):
                 break
-        except (urllib.error.URLError, OSError) as e:
+        except (urllib.error.URLError, OSError, TimeoutError) as e:
             detail = f"{type(e).__name__}: {e}"
-        time.sleep(5 * (attempt + 1))
+        if attempt < retries:
+            wait = RETRY_BASE_S * 2 ** attempt
+            print(f"    {name}: {detail}; retry {attempt + 1}/{retries} in {wait} s", flush=True)
+            time.sleep(wait)
     tmp.unlink(missing_ok=True)
     return {"file": name, "source": "amisr", "url": url, "status": "failed",
-            "detail": detail, "fetched_utc": now()}
+            "detail": f"{detail} after {attempt + 1} attempts", "fetched_utc": now()}
 
 
 def cmd_amisr(a):
@@ -92,7 +106,7 @@ def cmd_amisr(a):
     out.mkdir(parents=True, exist_ok=True)
     failed = 0
     for i, n in enumerate(names, 1):
-        row = fetch_amisr(n, out)
+        row = fetch_amisr(n, out, retries=a.retries)
         log(row)
         failed += row["status"] == "failed"
         print(f"[{i}/{len(names)}] {n}: {row['status']} {row.get('detail', '')}", flush=True)
@@ -152,6 +166,7 @@ def main(argv=None):
     s = sub.add_parser("amisr", help="download the original file list from data.amisr.com")
     s.add_argument("--list", default=str(ORIGINAL_LIST))
     s.add_argument("--out", default=str(ROOT / "data" / "raw" / "amisr"))
+    s.add_argument("--retries", type=int, default=5, help="retries per file on timeouts and 5xx")
     g = s.add_mutually_exclusive_group(required=True)
     g.add_argument("--limit", type=int)
     g.add_argument("--all", action="store_true")
