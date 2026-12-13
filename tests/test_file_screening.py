@@ -59,3 +59,17 @@ def test_screen_only_downloads_screens_and_deletes(server, tmp_path, monkeypatch
     da.main(["amisr", "--all", "--screen-only", "--list", str(lst), "--out", str(raw),
              "--screen-out", str(out_csv)])
     assert len(da.pd_read_files(out_csv)) == 2
+
+
+def test_corrupt_data_block_is_recorded_not_raised(tmp_path, monkeypatch):
+    # header and BeamCodes readable, data block not (as with 20150107.001_lp_1min-fitcal.h5)
+    fn = tmp_path / "corrupt.h5"
+    _write(fn, stripped=False)
+    import file_screening
+
+    def boom(*a, **k):
+        raise RuntimeError("Unable to synchronously check link existence (addr overflow)")
+    monkeypatch.setattr(file_screening, "read_beam_series", boom)
+    row = screen_file(fn)
+    assert not row["pass"] and not row["readable"]
+    assert row["reason"].startswith("unreadable: RuntimeError")

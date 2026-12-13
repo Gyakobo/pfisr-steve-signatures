@@ -116,8 +116,10 @@ def cmd_amisr(a):
     for i, n in enumerate(names, 1):
         row = fetch_amisr(n, out, retries=a.retries)
         if a.screen_only and row["status"] in ("ok", "present"):
-            append_row(a.screen_out, screen_file(out / n))
-            (out / n).unlink()
+            try:
+                append_row(a.screen_out, screen_file(out / n))
+            finally:
+                (out / n).unlink(missing_ok=True)
             row["status"] = "screened_deleted"
         log(row)
         failed += row["status"] == "failed"

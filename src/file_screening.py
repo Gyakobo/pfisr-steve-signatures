@@ -40,15 +40,20 @@ def screen_file(path, targets_km=TARGETS_KM, beam_code=UP_B_BEAM_CODE):
         return row
 
     failed = []
-    for alt in targets_km:
-        df = read_beam_series(path, alt, beam_code)
-        finite = np.isfinite(df.ti.to_numpy())
-        row["n_records"] = len(df)
-        row[f"gate_alt_km_{alt}"] = round(float(df.gate_alt_km.iloc[0]), 1)
-        row[f"n_finite_ti_{alt}"] = int(finite.sum())
-        row[f"n_valid_after_mask_{alt}"] = int(np.isfinite(quality_mask(df.ti, df.dti)).sum())
-        if not finite.any():
-            failed.append(str(alt))
+    try:
+        for alt in targets_km:
+            df = read_beam_series(path, alt, beam_code)
+            finite = np.isfinite(df.ti.to_numpy())
+            row["n_records"] = len(df)
+            row[f"gate_alt_km_{alt}"] = round(float(df.gate_alt_km.iloc[0]), 1)
+            row[f"n_finite_ti_{alt}"] = int(finite.sum())
+            row[f"n_valid_after_mask_{alt}"] = int(np.isfinite(quality_mask(df.ti, df.dti)).sum())
+            if not finite.any():
+                failed.append(str(alt))
+    except Exception as e:  # noqa: BLE001 - e.g. a corrupt HDF5 data block; recorded
+        row["readable"] = False
+        row["reason"] = f"unreadable: {type(e).__name__}: {e}"
+        return row
     if failed:
         row["reason"] = f"R2: Ti all-NaN at {'+'.join(failed)} km"
     else:
