@@ -1,0 +1,14 @@
+altitudes_km:
+- 240
+- 275
+baseline_min_samples: 5
+baseline_window_h: 2.0
+max_rel_err: 0.5
+merge_gap_min: 30
+min_valid_samples: 30
+ti_max_K: 20000
+ti_min_K: 0
+years:
+- 2014
+- 2015
+z_threshold: 3.5
