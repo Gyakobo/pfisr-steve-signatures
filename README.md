@@ -64,6 +64,7 @@ python experiments/01_legacy_rerun.py --raw data/raw/amisr --alt 275 \
 
 ```bash
 python experiments/05_stage3_detect.py   # corrected detector, 2014-2015
+python experiments/06_stage3_sectors.py  # sector rates, bootstrap, MLT figure
 ```
 
 ## Data

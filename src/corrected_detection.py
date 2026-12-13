@@ -99,10 +99,19 @@ def detect(df, cfg, mlt=None):
         info["status"] = "R3: too few valid samples"
         return empty, empty, info
 
-    d = df.loc[ok].reset_index(drop=True).copy()
+    d = df.loc[ok].copy()
+    if mlt is not None:  # caller-supplied MLT travels with its rows through the sort
+        d["mlt"] = np.asarray(mlt)[ok]
+    # some files hold records out of time order or repeated (20141015.002_lp_5min-fitcal.h5);
+    # sort by time and keep the first record of each time, counting what was dropped
+    n0 = len(d)
+    d = d.sort_values("t_mid", kind="stable").drop_duplicates("t_mid").reset_index(drop=True)
+    info["n_duplicate_times_dropped"] = n0 - len(d)
+    info["n_valid"] = len(d)
     d["baseline"] = rolling_baseline(d.t_mid, d.ti.to_numpy(float), cfg)
     d["z"] = (d.ti - d.baseline) / d.dti
-    d["mlt"] = mlt_hours(d.t_mid, d.gate_alt_km.iloc[0]) if mlt is None else np.asarray(mlt)[ok]
+    if mlt is None:
+        d["mlt"] = mlt_hours(d.t_mid, d.gate_alt_km.iloc[0])
     d["duration_s"] = d.t_end - d.t_start
 
     exposure = (d.assign(mlt_hour=np.floor(d.mlt).astype(int))

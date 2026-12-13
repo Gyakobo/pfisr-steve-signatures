@@ -74,3 +74,11 @@ def test_mlt_midnight_near_11_ut():
     t = dt.datetime(2015, 1, 1, 11, 0, tzinfo=dt.timezone.utc).timestamp()
     m = mlt_hours([t], 250)[0]
     assert min(m, 24 - m) < 0.75            # within 45 min of magnetic midnight
+
+
+def test_out_of_order_and_repeated_times():
+    df = series()
+    df.loc[150, "ti"] = 2500.0
+    shuffled = pd.concat([df.iloc[100:], df.iloc[:100], df.iloc[[10]]], ignore_index=True)
+    ev, ex, info = detect(shuffled, Stage3Config(), mlt=flat_mlt(shuffled))
+    assert len(ev) == 1 and info["n_duplicate_times_dropped"] == 1 and info["n_valid"] == 200
