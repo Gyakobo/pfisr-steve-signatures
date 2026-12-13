@@ -9,3 +9,4 @@ openpyxl>=3.1
 pyyaml>=6.0
 madrigalWeb>=3.3
 pytest>=8.0
+aacgmv2>=2.6

@@ -60,6 +60,12 @@ python experiments/01_legacy_rerun.py --raw data/raw/amisr --alt 275 \
     --legacy legacy/STEVE/New_API/excel_files/Dataset_2014-2016.xlsx
 ```
 
+## Stage 3
+
+```bash
+python experiments/05_stage3_detect.py   # corrected detector, 2014-2015
+```
+
 ## Data
 
 All inputs are downloaded again from the archives. The spreadsheets in the original repo are used only as a comparison target, never as data.
