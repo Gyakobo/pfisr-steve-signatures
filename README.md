@@ -66,6 +66,7 @@ python experiments/01_legacy_rerun.py --raw data/raw/amisr --alt 275 \
 python experiments/05_stage3_detect.py   # corrected detector, 2014-2015
 python experiments/06_stage3_sectors.py  # sector rates, bootstrap, MLT figure
 python experiments/07_stage4_sensitivity.py  # one-at-a-time threshold sensitivity
+python experiments/08_stage4_injection.py    # injection-recovery, false-alarm rate
 ```
 
 ## Data
