@@ -1,0 +1,1770 @@
+file,manual,download_status,readable,has_up_b,pass,reason,n_beams,n_records,gate_alt_km_240,n_finite_ti_240,n_valid_after_mask_240,gate_alt_km_275,n_finite_ti_275,n_valid_after_mask_275,rule
+20140102.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,197.0,240.6,194.0,193.0,264.1,195.0,195.0,pass
+20140102.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,47.0,240.6,46.0,39.0,264.1,47.0,44.0,pass
+20140102.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,148.0,240.6,146.0,146.0,264.1,146.0,144.0,pass
+20140102.005_lp_5min-cal.h5,kept,present,True,True,True,,4.0,102.0,240.6,102.0,100.0,264.1,102.0,100.0,pass
+20140103.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,197.0,240.6,194.0,194.0,264.1,194.0,194.0,pass
+20140103.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,148.0,240.6,145.0,145.0,264.1,145.0,145.0,pass
+20140103.005_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,390.0,240.6,388.0,371.0,264.1,390.0,381.0,pass
+20140105.001_lp_1min-cal.h5,kept,present,True,True,True,,41.0,1102.0,241.4,1082.0,642.0,276.6,1089.0,764.0,pass
+20140105.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,556.0,240.6,554.0,432.0,264.1,550.0,464.0,pass
+20140108.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,479.0,240.6,477.0,477.0,275.7,478.0,477.0,pass
+20140109.004_lp_1min-cal.h5,kept,present,True,True,True,,11.0,2589.0,239.2,2552.0,2402.0,286.1,2564.0,2498.0,pass
+20140111.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,197.0,240.6,196.0,191.0,264.1,196.0,191.0,pass
+20140111.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,148.0,240.6,140.0,79.0,264.1,140.0,97.0,pass
+20140111.007_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1015.0,240.6,999.0,891.0,264.1,1006.0,945.0,pass
+20140117.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,810.0,240.6,801.0,503.0,264.1,793.0,529.0,pass
+20140120.003_lp_3min-cal.h5,kept,present,True,True,True,,7.0,4403.0,240.6,4330.0,4123.0,264.1,4343.0,4220.0,pass
+20140130.007_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1474.0,240.6,1440.0,990.0,264.1,1429.0,1037.0,pass
+20140204.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,270.0,240.6,258.0,186.0,264.1,261.0,203.0,pass
+20140206.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,471.0,240.6,465.0,465.0,275.7,465.0,465.0,pass
+20140207.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,338.0,240.6,328.0,324.0,264.1,330.0,327.0,pass
+20140208.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,440.0,240.6,429.0,423.0,264.1,434.0,428.0,pass
+20140208.006_lp_5min-cal.h5,kept,present,True,True,True,,4.0,174.0,240.6,172.0,172.0,264.1,172.0,172.0,pass
+20140209.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,435.0,240.6,419.0,390.0,264.1,424.0,402.0,pass
+20140209.007_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1577.0,240.6,1551.0,1433.0,264.1,1557.0,1491.0,pass
+20140215.006_lp_5min-cal.h5,kept,present,True,True,True,,4.0,177.0,240.6,174.0,157.0,264.1,176.0,157.0,pass
+20140216.001_lp_1min-cal.h5,kept,present,True,True,True,,11.0,494.0,239.2,487.0,487.0,286.1,488.0,488.0,pass
+20140216.006_lp_5min-cal.h5,kept,present,True,True,True,,4.0,175.0,240.6,173.0,172.0,264.1,173.0,173.0,pass
+20140217.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,424.0,240.6,408.0,297.0,264.1,411.0,329.0,pass
+20140218.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,423.0,240.6,397.0,175.0,264.1,396.0,225.0,pass
+20140218.014_lp_5min-cal.h5,kept,present,True,True,True,,4.0,324.0,240.6,309.0,300.0,264.1,313.0,304.0,pass
+20140219.009_lp_5min-cal.h5,kept,present,True,True,True,,6.0,70.0,240.6,67.0,67.0,275.7,67.0,67.0,pass
+20140220.001_lp_3min-cal.h5,kept,present,True,True,True,,11.0,118.0,240.6,114.0,114.0,264.1,116.0,116.0,pass
+20140220.003_lp_1min-cal.h5,kept,present,True,True,True,,11.0,491.0,239.2,445.0,441.0,286.1,458.0,454.0,pass
+20140221.001_lp_1min-cal.h5,kept,present,True,True,True,,41.0,510.0,241.4,483.0,405.0,276.6,495.0,419.0,pass
+20140221.008_lp_3min-cal.h5,kept,present,True,True,True,,11.0,286.0,240.6,277.0,276.0,264.1,278.0,276.0,pass
+20140222.002_lp_1min-cal.h5,kept,present,True,True,True,,23.0,245.0,240.6,240.0,237.0,264.1,242.0,241.0,pass
+20140223.002_lp_1min-cal.h5,kept,present,True,True,True,,13.0,108.0,240.6,105.0,105.0,264.1,105.0,105.0,pass
+20140223.004_lp_1min-cal.h5,kept,present,True,True,True,,23.0,246.0,240.6,242.0,240.0,264.1,244.0,237.0,pass
+20140223.006_lp_3min-cal.h5,kept,present,True,True,True,,11.0,255.0,240.6,251.0,249.0,264.1,251.0,249.0,pass
+20140224.001_lp_1min-cal.h5,kept,present,True,True,True,,13.0,108.0,240.6,106.0,106.0,264.1,106.0,106.0,pass
+20140224.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,444.0,240.6,438.0,414.0,264.1,442.0,434.0,pass
+20140224.004_lp_3min-cal.h5,kept,present,True,True,True,,11.0,254.0,240.6,250.0,249.0,264.1,249.0,249.0,pass
+20140225.001_lp_1min-cal.h5,kept,present,True,True,True,,13.0,108.0,240.6,106.0,106.0,264.1,106.0,106.0,pass
+20140225.003_lp_1min-cal.h5,kept,present,True,True,True,,23.0,444.0,240.6,436.0,408.0,264.1,442.0,432.0,pass
+20140225.004_lp_3min-cal.h5,kept,present,True,True,True,,11.0,290.0,240.6,286.0,285.0,264.1,285.0,285.0,pass
+20140226.002_lp_1min-cal.h5,kept,present,True,True,True,,41.0,502.0,241.4,463.0,204.0,276.6,480.0,294.0,pass
+20140226.014_lp_3min-cal.h5,kept,present,True,True,True,,11.0,290.0,240.6,285.0,281.0,264.1,285.0,284.0,pass
+20140227.009_lp_3min-cal.h5,kept,present,True,True,True,,11.0,164.0,240.6,157.0,156.0,264.1,160.0,160.0,pass
+20140227.014_lp_3min-cal.h5,kept,present,True,True,True,,11.0,296.0,240.6,293.0,293.0,264.1,293.0,293.0,pass
+20140228.001_lp_1min-cal.h5,kept,present,True,True,True,,11.0,261.0,239.2,247.0,247.0,286.1,250.0,250.0,pass
+20140228.017_lp_3min-cal.h5,kept,present,True,True,True,,11.0,291.0,240.6,282.0,282.0,264.1,284.0,284.0,pass
+20140301.001_lp_1min-cal.h5,kept,present,True,True,True,,13.0,117.0,240.6,114.0,114.0,264.1,114.0,114.0,pass
+20140301.003_lp_1min-cal.h5,kept,present,True,True,True,,11.0,503.0,239.2,492.0,491.0,286.1,500.0,500.0,pass
+20140301.004_lp_3min-cal.h5,kept,present,True,True,True,,11.0,225.0,240.6,223.0,222.0,264.1,222.0,222.0,pass
+20140302.001_lp_1min-cal.h5,kept,present,True,True,True,,13.0,109.0,240.6,106.0,106.0,264.1,106.0,106.0,pass
+20140302.003_lp_1min-cal.h5,kept,present,True,True,True,,11.0,495.0,239.2,471.0,343.0,286.1,488.0,486.0,pass
+20140302.008_lp_3min-cal.h5,kept,present,True,True,True,,11.0,255.0,240.6,248.0,248.0,264.1,248.0,248.0,pass
+20140303.003_lp_1min-cal.h5,kept,present,True,True,True,,13.0,105.0,240.6,100.0,100.0,264.1,100.0,100.0,pass
+20140303.007_lp_1min-cal.h5,kept,present,True,True,True,,11.0,491.0,239.2,470.0,470.0,286.1,472.0,472.0,pass
+20140303.018_lp_3min-cal.h5,kept,present,True,True,True,,11.0,247.0,240.6,244.0,244.0,264.1,244.0,244.0,pass
+20140304.007_lp_1min-cal.h5,kept,present,True,True,True,,11.0,493.0,239.2,479.0,479.0,286.1,483.0,483.0,pass
+20140304.014_lp_3min-cal.h5,kept,present,True,True,True,,11.0,293.0,240.6,287.0,287.0,264.1,287.0,287.0,pass
+20140305.005_lp_1min-cal.h5,kept,present,True,True,True,,23.0,428.0,240.6,405.0,323.0,264.1,412.0,387.0,pass
+20140305.016_lp_3min-cal.h5,kept,present,True,True,True,,11.0,268.0,240.6,260.0,260.0,264.1,260.0,260.0,pass
+20140306.009_lp_1min-cal.h5,kept,present,True,True,True,,23.0,437.0,240.6,415.0,285.0,264.1,425.0,355.0,pass
+20140306.014_lp_3min-cal.h5,kept,present,True,True,True,,11.0,243.0,240.6,234.0,234.0,264.1,234.0,234.0,pass
+20140307.005_lp_1min-cal.h5,kept,present,True,True,True,,13.0,100.0,240.6,92.0,92.0,264.1,92.0,92.0,pass
+20140307.011_lp_1min-cal.h5,kept,present,True,True,True,,11.0,498.0,239.2,473.0,278.0,286.1,485.0,415.0,pass
+20140307.014_lp_3min-cal.h5,kept,present,True,True,True,,11.0,175.0,240.6,170.0,162.0,264.1,170.0,169.0,pass
+20140308.004_lp_1min-cal.h5,kept,present,True,True,True,,23.0,433.0,240.6,408.0,313.0,264.1,423.0,404.0,pass
+20140309.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,71.0,240.6,71.0,71.0,264.1,71.0,71.0,pass
+20140309.002_lp_1min-cal.h5,kept,present,True,True,True,,23.0,438.0,240.6,408.0,241.0,264.1,417.0,292.0,pass
+20140309.007_lp_5min-cal.h5,kept,present,True,True,True,,4.0,2587.0,240.6,2451.0,2267.0,264.1,2463.0,2355.0,pass
+20140319.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,425.0,240.6,421.0,421.0,275.7,425.0,425.0,pass
+20140320.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1052.0,240.6,1025.0,964.0,264.1,1032.0,1019.0,pass
+20140323.008_lp_5min-cal.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20140324.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1082.0,240.6,1067.0,1028.0,264.1,1073.0,1062.0,pass
+20140328.002_lp_1min-cal.h5,kept,present,True,True,True,,23.0,422.0,240.6,395.0,344.0,264.1,404.0,382.0,pass
+20140328.012_lp_5min-cal.h5,kept,present,True,True,True,,4.0,163.0,240.6,160.0,160.0,264.1,160.0,160.0,pass
+20140329.009_lp_1min-cal.h5,kept,present,True,True,True,,23.0,433.0,240.6,410.0,354.0,264.1,420.0,408.0,pass
+20140329.016_lp_5min-cal.h5,kept,present,True,True,True,,4.0,156.0,240.6,152.0,152.0,264.1,152.0,152.0,pass
+20140330.012_lp_5min-cal.h5,kept,present,True,True,True,,4.0,171.0,240.6,171.0,170.0,264.1,171.0,170.0,pass
+20140405.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,348.0,240.6,342.0,342.0,264.1,342.0,342.0,pass
+20140406.014_lp_5min-cal.h5,kept,present,True,True,True,,4.0,177.0,240.6,176.0,176.0,264.1,176.0,176.0,pass
+20140408.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,69.0,240.6,66.0,66.0,264.1,66.0,66.0,pass
+20140408.023_lp_5min-cal.h5,kept,present,True,True,True,,4.0,452.0,240.6,441.0,427.0,264.1,445.0,439.0,pass
+20140410.009_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1432.0,240.6,1320.0,1303.0,264.1,1325.0,1320.0,pass
+20140416.011_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1279.0,240.6,1205.0,1200.0,264.1,1211.0,1208.0,pass
+20140421.015_lp_5min-cal.h5,kept,present,True,True,True,,4.0,297.0,240.6,283.0,270.0,264.1,286.0,282.0,pass
+20140423.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,526.0,240.6,494.0,475.0,264.1,498.0,494.0,pass
+20140426.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1194.0,240.6,1136.0,1132.0,264.1,1146.0,1143.0,pass
+20140430.023_lp_5min-cal.h5,kept,present,True,True,True,,4.0,631.0,240.6,608.0,606.0,264.1,610.0,609.0,pass
+20140508.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,867.0,240.6,867.0,864.0,264.1,867.0,864.0,pass
+20140901.011_lp_5min-cal.h5,kept,present,True,True,True,,4.0,171.0,240.6,166.0,166.0,264.1,164.0,164.0,pass
+20140902.014_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1049.0,240.6,880.0,870.0,264.1,884.0,878.0,pass
+20140907.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,341.0,240.6,325.0,270.0,264.1,323.0,283.0,pass
+20140908.012_lp_5min-cal.h5,kept,present,True,True,True,,4.0,131.0,240.6,126.0,125.0,264.1,126.0,125.0,pass
+20140909.016_lp_5min-cal.h5,kept,present,True,True,True,,4.0,601.0,240.6,572.0,554.0,264.1,572.0,571.0,pass
+20140916.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,509.0,240.6,467.0,434.0,264.1,473.0,469.0,pass
+20140919.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,498.0,240.6,493.0,437.0,264.1,497.0,457.0,pass
+20140922.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,157.0,240.6,156.0,156.0,264.1,155.0,155.0,pass
+20140926.004_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1111.0,240.6,1084.0,1070.0,264.1,1092.0,1078.0,pass
+20141015.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,956.0,239.5,939.0,852.0,286.4,938.0,858.0,pass
+20141104.001_lp_1min-cal.h5,kept,present,True,True,True,,6.0,204.0,239.2,202.0,202.0,286.1,204.0,204.0,pass
+20141107.005_lp_1min-cal.h5,kept,present,True,True,True,,6.0,205.0,239.2,205.0,205.0,286.1,205.0,205.0,pass
+20141110.002_lp_1min-cal.h5,kept,present,True,True,True,,6.0,205.0,239.2,200.0,200.0,286.1,205.0,205.0,pass
+20141113.007_lp_1min-cal.h5,kept,present,True,True,True,,6.0,104.0,239.2,100.0,99.0,286.1,104.0,104.0,pass
+20141115.009_lp_5min-cal.h5,kept,present,True,True,True,,4.0,175.0,239.5,174.0,174.0,286.4,174.0,174.0,pass
+20141116.002_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,525.0,480.0,264.1,530.0,488.0,pass
+20141117.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,517.0,338.0,264.1,532.0,399.0,pass
+20141118.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,530.0,529.0,264.1,538.0,538.0,pass
+20141119.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,522.0,412.0,264.1,533.0,473.0,pass
+20141120.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,532.0,524.0,264.1,537.0,536.0,pass
+20141121.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,525.0,506.0,264.1,536.0,527.0,pass
+20141122.002_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,527.0,503.0,264.1,539.0,531.0,pass
+20141125.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,522.0,399.0,264.1,530.0,455.0,pass
+20141201.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,842.0,239.5,826.0,777.0,286.4,832.0,809.0,pass
+20141204.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,270.0,239.5,270.0,270.0,286.4,270.0,270.0,pass
+20141206.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,71.0,239.5,69.0,69.0,286.4,70.0,70.0,pass
+20141206.002_lp_1min.h5,kept,present,True,True,True,,6.0,205.0,239.2,205.0,205.0,286.1,205.0,205.0,pass
+20141206.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,167.0,239.5,166.0,147.0,286.4,165.0,157.0,pass
+20141208.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,71.0,239.5,69.0,69.0,286.4,70.0,70.0,pass
+20141208.002_lp_1min.h5,kept,present,True,True,True,,6.0,205.0,239.2,204.0,204.0,286.1,205.0,205.0,pass
+20141208.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,314.0,239.5,307.0,297.0,286.4,308.0,282.0,pass
+20141209.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,449.0,239.5,449.0,447.0,286.4,449.0,445.0,pass
+20141211.001_lp_1min.h5,kept,present,True,True,True,,6.0,205.0,239.2,190.0,154.0,286.1,203.0,181.0,pass
+20141211.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,238.0,239.5,230.0,204.0,286.4,238.0,216.0,pass
+20141212.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,526.0,526.0,264.1,538.0,537.0,pass
+20141212.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20141213.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,543.0,240.6,533.0,526.0,264.1,537.0,537.0,pass
+20141213.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,151.0,239.5,148.0,143.0,286.4,150.0,150.0,pass
+20141214.004_lp_1min.h5,kept,present,True,True,True,,6.0,205.0,239.2,205.0,205.0,286.1,205.0,205.0,pass
+20141214.005_lp_5min-cal.h5,kept,present,True,True,True,,4.0,238.0,239.5,237.0,235.0,286.4,237.0,233.0,pass
+20141215.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,345.0,240.6,335.0,332.0,264.1,337.0,334.0,pass
+20141215.002_lp_1min-fitcal.h5,kept,present,True,True,True,,35.0,10145.0,241.4,10057.0,8411.0,276.6,10111.0,9003.0,pass
+20141222.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,119.0,239.5,119.0,116.0,286.4,119.0,118.0,pass
+20141223.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,70.0,239.5,70.0,70.0,286.4,70.0,70.0,pass
+20141224.004_lp_5min-cal.h5,kept,present,True,True,True,,4.0,214.0,239.5,213.0,199.0,286.4,214.0,204.0,pass
+20141226.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,143.0,239.5,141.0,139.0,286.4,142.0,142.0,pass
+20141226.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,214.0,239.5,212.0,210.0,286.4,214.0,213.0,pass
+20141227.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,1146.0,239.5,1142.0,1134.0,286.4,1146.0,1136.0,pass
+20150101.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1515.0,239.5,1506.0,1476.0,286.4,1512.0,1473.0,pass
+20150107.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,238.0,239.5,230.0,228.0,286.4,237.0,233.0,pass
+20150108.001_lp_1min-fitcal.h5,kept,present,True,True,True,,6.0,205.0,239.2,204.0,204.0,286.1,205.0,205.0,pass
+20150108.003_lp_5min-cal.h5,kept,present,True,True,True,,6.0,71.0,240.6,70.0,70.0,275.7,70.0,70.0,pass
+20150109.002_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,482.0,240.6,479.0,181.0,275.8,478.0,145.0,pass
+20150110.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,533.0,246.0,275.8,539.0,225.0,pass
+20150110.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150111.001_lp_1min-fitcal.h5,kept,present,True,True,True,,6.0,205.0,239.2,205.0,205.0,286.1,205.0,205.0,pass
+20150111.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,262.0,239.5,262.0,252.0,286.4,262.0,255.0,pass
+20150112.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,99.0,99.0,275.7,99.0,99.0,pass
+20150112.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,226.0,239.5,226.0,221.0,286.4,226.0,223.0,pass
+20150113.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,98.0,98.0,275.7,99.0,99.0,pass
+20150113.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,226.0,239.5,226.0,226.0,286.4,226.0,226.0,pass
+20150114.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,99.0,99.0,275.7,99.0,99.0,pass
+20150114.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,226.0,239.5,225.0,224.0,286.4,225.0,225.0,pass
+20150115.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,99.0,99.0,275.7,99.0,99.0,pass
+20150115.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,202.0,239.5,201.0,201.0,286.4,201.0,201.0,pass
+20150116.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,98.0,240.6,98.0,60.0,275.8,98.0,66.0,pass
+20150116.002_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,99.0,99.0,275.7,99.0,99.0,pass
+20150116.003_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,197.0,240.6,193.0,53.0,275.8,196.0,111.0,pass
+20150116.004_lp_5min-cal.h5,kept,present,True,True,True,,4.0,155.0,239.5,154.0,152.0,286.4,154.0,154.0,pass
+20150117.002_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,99.0,99.0,275.7,99.0,99.0,pass
+20150117.004_lp_5min-cal.h5,kept,present,True,True,True,,4.0,178.0,239.5,173.0,137.0,286.4,175.0,134.0,pass
+20150118.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,94.0,88.0,275.7,98.0,93.0,pass
+20150118.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,226.0,239.5,220.0,156.0,286.4,223.0,169.0,pass
+20150119.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,100.0,240.6,95.0,72.0,275.7,92.0,64.0,pass
+20150119.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,202.0,239.5,200.0,149.0,286.4,195.0,147.0,pass
+20150120.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,120.0,240.6,118.0,116.0,275.7,119.0,115.0,pass
+20150120.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,214.0,239.5,211.0,203.0,286.4,212.0,207.0,pass
+20150121.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,120.0,240.6,115.0,108.0,275.7,119.0,115.0,pass
+20150121.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,191.0,239.5,189.0,188.0,286.4,189.0,189.0,pass
+20150122.006_lp_3min-cal.h5,kept,present,True,True,True,,4.0,120.0,240.6,119.0,119.0,275.7,119.0,119.0,pass
+20150122.007_lp_5min-cal.h5,kept,present,True,True,True,,4.0,205.0,239.5,201.0,197.0,286.4,200.0,195.0,pass
+20150123.005_lp_3min-cal.h5,kept,present,True,True,True,,4.0,94.0,240.6,93.0,93.0,275.7,93.0,93.0,pass
+20150123.006_lp_5min-cal.h5,kept,present,True,True,True,,4.0,214.0,240.6,212.0,212.0,264.1,213.0,213.0,pass
+20150124.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,120.0,240.6,119.0,119.0,275.7,119.0,119.0,pass
+20150124.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,214.0,240.6,213.0,213.0,264.1,213.0,213.0,pass
+20150125.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,117.0,240.6,114.0,114.0,275.7,115.0,115.0,pass
+20150125.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,214.0,240.6,213.0,213.0,264.1,213.0,213.0,pass
+20150126.001_lp_3min-cal.h5,kept,present,True,True,True,,4.0,119.0,240.6,116.0,116.0,275.7,116.0,116.0,pass
+20150126.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,357.0,240.6,353.0,351.0,264.1,354.0,354.0,pass
+20150127.001_lp_5min-cal.h5,kept,present,True,True,True,,6.0,71.0,240.6,70.0,70.0,275.7,70.0,70.0,pass
+20150128.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,291.0,240.6,290.0,286.0,264.1,291.0,291.0,pass
+20150129.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,66.0,239.5,65.0,65.0,286.4,65.0,65.0,pass
+20150129.002_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,540.0,320.0,275.8,539.0,326.0,pass
+20150129.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,154.0,286.4,154.0,153.0,pass
+20150130.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,532.0,215.0,275.8,542.0,261.0,pass
+20150130.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,2865.0,239.5,2839.0,2759.0,286.4,2860.0,2817.0,pass
+20150210.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,154.0,239.5,151.0,137.0,286.4,151.0,129.0,pass
+20150210.002_lp_1min-fitcal.h5,kept,present,True,True,True,,7.0,7275.0,240.6,7209.0,6452.0,264.1,7223.0,6590.0,pass
+20150215.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,68.0,239.5,68.0,68.0,286.4,68.0,68.0,pass
+20150217.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,591.0,240.6,561.0,539.0,264.1,567.0,544.0,pass
+20150217.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,143.0,239.5,142.0,142.0,286.4,142.0,142.0,pass
+20150218.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,593.0,240.6,575.0,570.0,264.1,579.0,574.0,pass
+20150218.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,178.0,239.5,177.0,177.0,286.4,177.0,177.0,pass
+20150219.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,131.0,239.5,130.0,130.0,286.4,130.0,130.0,pass
+20150220.001_lp_1min-cal.h5,kept,present,True,True,True,,23.0,593.0,240.6,582.0,575.0,264.1,589.0,587.0,pass
+20150220.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,178.0,239.5,177.0,177.0,286.4,177.0,176.0,pass
+20150221.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,167.0,239.5,165.0,164.0,286.4,167.0,165.0,pass
+20150222.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,159.0,239.5,157.0,157.0,286.4,158.0,158.0,pass
+20150223.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,285.0,239.5,278.0,278.0,286.4,285.0,284.0,pass
+20150225.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,285.0,239.5,282.0,280.0,286.4,284.0,284.0,pass
+20150227.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,571.0,239.5,569.0,518.0,286.4,570.0,543.0,pass
+20150301.001_lp_3min-fitcal.h5,kept,present,True,True,True,,4.0,4321.0,239.5,4279.0,3632.0,274.7,4301.0,3851.0,pass
+20150313.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,154.0,286.4,155.0,155.0,pass
+20150314.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150315.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,143.0,239.5,143.0,143.0,286.4,143.0,143.0,pass
+20150316.001_lp_1min-cal.h5,kept,present,True,True,True,,5.0,384.0,240.6,379.0,378.0,275.7,381.0,381.0,pass
+20150316.002_lp_1min-fitcal.h5,kept,present,True,True,True,,4.0,823.0,239.5,818.0,741.0,286.4,820.0,796.0,pass
+20150317.001_lp_1min-fitcal.h5,kept,present,True,True,True,,5.0,384.0,240.6,383.0,382.0,275.7,381.0,381.0,pass
+20150317.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,67.0,239.5,67.0,67.0,286.4,67.0,67.0,pass
+20150317.005_lp_1min-cal.h5,kept,present,True,True,True,,7.0,385.0,240.6,376.0,376.0,264.1,371.0,371.0,pass
+20150318.001_lp_1min-cal.h5,kept,present,True,True,True,,11.0,1406.0,240.6,1353.0,1342.0,264.1,1365.0,1326.0,pass
+20150319.001_lp_1min-cal.h5,kept,present,True,True,True,,5.0,385.0,240.6,377.0,377.0,275.7,378.0,378.0,pass
+20150319.002_lp_1min-cal.h5,kept,present,True,True,True,,11.0,826.0,240.6,809.0,808.0,264.1,807.0,805.0,pass
+20150320.001_lp_1min-cal.h5,kept,present,True,True,True,,5.0,384.0,240.6,369.0,369.0,275.7,380.0,380.0,pass
+20150320.002_lp_1min-cal.h5,kept,present,True,True,True,,11.0,826.0,240.6,808.0,796.0,264.1,812.0,793.0,pass
+20150321.001_lp_1min-cal.h5,kept,present,True,True,True,,5.0,384.0,240.6,373.0,373.0,275.7,378.0,378.0,pass
+20150321.002_lp_1min-cal.h5,kept,present,True,True,True,,11.0,568.0,240.6,559.0,557.0,264.1,564.0,564.0,pass
+20150322.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,357.0,239.5,355.0,353.0,286.4,357.0,357.0,pass
+20150323.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,202.0,239.5,201.0,201.0,286.4,202.0,202.0,pass
+20150324.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,202.0,239.5,201.0,201.0,286.4,202.0,202.0,pass
+20150325.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,202.0,239.5,200.0,200.0,286.4,202.0,202.0,pass
+20150326.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,202.0,239.5,202.0,200.0,286.4,202.0,202.0,pass
+20150327.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150328.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,167.0,239.5,166.0,164.0,286.4,166.0,166.0,pass
+20150329.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1911.0,239.5,1885.0,1817.0,286.4,1909.0,1889.0,pass
+20150405.002_lp_5min.h5,kept,present,True,True,True,,4.0,95.0,239.5,91.0,91.0,286.4,95.0,95.0,pass
+20150405.003_lp_5min.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20150406.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,357.0,239.5,353.0,336.0,286.4,357.0,354.0,pass
+20150407.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1797.0,239.5,1782.0,1706.0,286.4,1797.0,1791.0,pass
+20150414.002_lp_5min.h5,kept,present,True,True,True,,4.0,155.0,239.5,154.0,154.0,286.4,155.0,155.0,pass
+20150415.002_lp_5min.h5,kept,present,True,True,True,,4.0,161.0,239.5,158.0,158.0,286.4,161.0,161.0,pass
+20150416.003_lp_5min.h5,kept,present,True,True,True,,4.0,155.0,239.5,150.0,150.0,286.4,155.0,155.0,pass
+20150417.003_lp_5min.h5,kept,present,True,True,True,,4.0,98.0,239.5,92.0,92.0,286.4,96.0,96.0,pass
+20150418.002_lp_5min.h5,kept,present,True,True,True,,4.0,208.0,239.5,207.0,207.0,286.4,205.0,205.0,pass
+20150419.003_lp_5min.h5,kept,present,True,True,True,,4.0,155.0,239.5,154.0,153.0,286.4,153.0,153.0,pass
+20150420.002_lp_5min.h5,kept,present,True,True,True,,4.0,202.0,239.5,202.0,202.0,286.4,201.0,201.0,pass
+20150421.002_lp_5min.h5,kept,present,True,True,True,,4.0,60.0,239.5,59.0,59.0,286.4,60.0,60.0,pass
+20150421.003_lp_5min.h5,kept,present,True,True,True,,6.0,71.0,240.6,70.0,70.0,275.7,71.0,71.0,pass
+20150422.001_lp_5min.h5,kept,present,True,True,True,,4.0,71.0,239.5,70.0,70.0,286.4,70.0,70.0,pass
+20150422.004_lp_5min.h5,kept,present,True,True,True,,4.0,155.0,239.5,154.0,154.0,286.4,155.0,155.0,pass
+20150423.002_lp_5min.h5,kept,present,True,True,True,,4.0,202.0,239.5,201.0,201.0,286.4,202.0,202.0,pass
+20150424.002_lp_5min.h5,kept,present,True,True,True,,4.0,155.0,239.5,154.0,154.0,286.4,155.0,155.0,pass
+20150425.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,725.0,239.5,725.0,722.0,286.4,725.0,725.0,pass
+20150503.002_lp_5min.h5,kept,present,True,True,True,,4.0,244.0,239.5,242.0,242.0,286.4,244.0,244.0,pass
+20150504.002_lp_5min.h5,kept,present,True,True,True,,4.0,529.0,239.5,525.0,525.0,286.4,529.0,529.0,pass
+20150506.003_lp_5min.h5,kept,present,True,True,True,,4.0,183.0,239.5,179.0,179.0,286.4,182.0,182.0,pass
+20150507.003_lp_5min.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20150508.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,351.0,239.5,351.0,351.0,286.4,351.0,351.0,pass
+20150509.012_lp_5min.h5,kept,present,True,True,True,,4.0,173.0,239.5,173.0,173.0,286.4,173.0,173.0,pass
+20150510.010_lp_5min.h5,kept,present,True,True,True,,4.0,214.0,239.5,212.0,212.0,286.4,213.0,213.0,pass
+20150511.003_lp_5min.h5,kept,present,True,True,True,,4.0,151.0,239.5,140.0,140.0,286.4,151.0,151.0,pass
+20150512.003_lp_5min.h5,kept,present,True,True,True,,4.0,137.0,239.5,127.0,127.0,286.4,135.0,135.0,pass
+20150513.003_lp_5min.h5,kept,present,True,True,True,,4.0,189.0,239.5,181.0,181.0,286.4,186.0,186.0,pass
+20150514.010_lp_5min.h5,kept,present,True,True,True,,4.0,179.0,239.5,173.0,173.0,286.4,178.0,178.0,pass
+20150515.002_lp_5min.h5,kept,present,True,True,True,,4.0,143.0,239.5,143.0,143.0,286.4,140.0,140.0,pass
+20150516.003_lp_5min.h5,kept,present,True,True,True,,4.0,638.0,239.5,627.0,627.0,286.4,637.0,637.0,pass
+20150519.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,701.0,239.5,701.0,701.0,286.4,701.0,701.0,pass
+20150522.003_lp_5min.h5,kept,present,True,True,True,,4.0,583.0,239.5,578.0,578.0,286.4,582.0,582.0,pass
+20150524.001_lp_5min.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20150525.001_lp_5min.h5,kept,present,True,True,True,,4.0,48.0,239.5,48.0,48.0,286.4,48.0,48.0,pass
+20150525.004_lp_5min.h5,kept,present,True,True,True,,4.0,131.0,239.5,131.0,131.0,286.4,131.0,131.0,pass
+20150526.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,410.0,239.5,410.0,410.0,286.4,410.0,410.0,pass
+20150528.002_lp_5min.h5,kept,present,True,True,True,,4.0,123.0,239.5,123.0,123.0,286.4,123.0,123.0,pass
+20150528.004_lp_5min.h5,kept,present,True,True,True,,4.0,119.0,239.5,119.0,119.0,286.4,119.0,119.0,pass
+20150529.002_lp_5min.h5,kept,present,True,True,True,,4.0,1118.0,239.5,1111.0,1111.0,286.4,1118.0,1118.0,pass
+20150602.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150603.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,129.0,239.5,129.0,129.0,286.4,129.0,129.0,pass
+20150604.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,707.0,239.5,707.0,707.0,286.4,707.0,707.0,pass
+20150606.001_lp_5min.h5,kept,present,True,True,True,,6.0,71.0,240.6,70.0,70.0,275.7,70.0,70.0,pass
+20150607.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,357.0,239.5,356.0,356.0,286.4,357.0,357.0,pass
+20150608.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150609.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150610.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150611.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150612.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,828.0,239.5,825.0,825.0,286.4,828.0,828.0,pass
+20150615.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1569.0,239.5,1566.0,1566.0,286.4,1568.0,1568.0,pass
+20150621.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,137.0,239.5,134.0,134.0,286.4,135.0,134.0,pass
+20150622.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,170.0,239.5,170.0,170.0,286.4,170.0,170.0,pass
+20150622.004_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,1127.0,240.6,1093.0,1088.0,264.1,1104.0,1095.0,pass
+20150623.002_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,486.0,240.6,458.0,458.0,264.1,479.0,478.0,pass
+20150624.002_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,516.0,240.6,495.0,494.0,264.1,505.0,504.0,pass
+20150624.004_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,781.0,240.6,777.0,777.0,264.1,781.0,781.0,pass
+20150625.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,508.0,239.5,508.0,508.0,286.4,507.0,507.0,pass
+20150627.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,80.0,239.5,80.0,80.0,286.4,80.0,80.0,pass
+20150629.005_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1264.0,239.5,1264.0,1264.0,286.4,1264.0,1264.0,pass
+20150704.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150705.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150706.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,297.0,239.5,297.0,297.0,286.4,297.0,297.0,pass
+20150707.001_lp_5min.h5,kept,present,True,True,True,,6.0,40.0,240.6,40.0,40.0,275.7,40.0,40.0,pass
+20150708.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1046.0,239.5,1045.0,1030.0,286.4,1046.0,1030.0,pass
+20150712.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,421.0,239.5,421.0,421.0,286.4,421.0,421.0,pass
+20150714.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,241.0,239.5,241.0,241.0,286.4,241.0,241.0,pass
+20150715.002_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,2839.0,240.6,2839.0,2839.0,264.1,2839.0,2839.0,pass
+20150717.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1084.0,239.5,1084.0,1084.0,286.4,1084.0,1084.0,pass
+20150721.001_lp_5min.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20150722.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,124.0,239.5,124.0,123.0,286.4,124.0,123.0,pass
+20150722.003_lp_1min-cal.h5,kept,present,True,True,True,,11.0,619.0,240.6,605.0,605.0,264.1,612.0,612.0,pass
+20150722.005_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,1208.0,239.5,1208.0,1208.0,286.4,1208.0,1206.0,pass
+20150728.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,473.0,239.5,472.0,472.0,286.4,473.0,472.0,pass
+20150729.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,928.0,239.5,928.0,924.0,286.4,926.0,922.0,pass
+20150813.002_lp_1min.h5,kept,present,True,True,True,,5.0,277.0,240.6,268.0,268.0,275.7,276.0,276.0,pass
+20150822.002_lp_5min.h5,kept,present,True,True,True,,6.0,37.0,240.6,37.0,37.0,275.7,37.0,37.0,pass
+20150921.001_lp_5min.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20151004.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,240.0,239.5,236.0,202.0,286.4,237.0,177.0,pass
+20151005.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,256.0,239.5,246.0,215.0,286.4,253.0,182.0,pass
+20151006.001_lp_5min-fitcal.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20151007.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,71.0,239.5,69.0,64.0,286.4,70.0,66.0,pass
+20151007.002_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,530.0,159.0,275.8,536.0,61.0,pass
+20151007.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,150.0,239.5,148.0,146.0,286.4,150.0,147.0,pass
+20151008.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,524.0,414.0,264.1,519.0,304.0,pass
+20151008.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,103.0,239.5,103.0,79.0,286.4,103.0,77.0,pass
+20151009.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,266.0,240.6,254.0,141.0,264.1,253.0,104.0,pass
+20151010.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,45.0,239.5,45.0,45.0,286.4,45.0,45.0,pass
+20151012.001_lp_3min-fitcal.h5,kept,present,True,True,True,,50.0,118.0,240.6,114.0,109.0,275.7,115.0,112.0,pass
+20151012.002_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,247.0,240.6,242.0,227.0,264.1,242.0,226.0,pass
+20151012.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,149.0,239.5,148.0,142.0,286.4,149.0,139.0,pass
+20151013.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,526.0,345.0,264.1,527.0,289.0,pass
+20151013.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,143.0,239.5,143.0,140.0,286.4,142.0,136.0,pass
+20151014.001_lp_5min-cal.h5,kept,present,True,True,True,,50.0,92.0,240.6,81.0,80.0,275.7,87.0,83.0,pass
+20151014.002_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,197.0,240.6,189.0,105.0,264.1,192.0,124.0,pass
+20151014.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,428.0,239.5,423.0,390.0,286.4,428.0,392.0,pass
+20151016.001_lp_3min-fitcal.h5,kept,present,True,True,True,,50.0,149.0,240.6,145.0,136.0,275.7,147.0,137.0,pass
+20151016.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,176.0,239.5,174.0,168.0,286.4,175.0,168.0,pass
+20151017.001_lp_5min-cal.h5,kept,present,True,True,True,,50.0,92.0,240.6,88.0,88.0,275.7,87.0,87.0,pass
+20151017.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,143.0,239.5,143.0,143.0,286.4,143.0,143.0,pass
+20151018.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,190.0,239.5,186.0,185.0,286.4,190.0,181.0,pass
+20151019.001_lp_5min-cal.h5,kept,present,True,True,True,,50.0,92.0,240.6,86.0,35.0,275.7,83.0,39.0,pass
+20151019.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,190.0,239.5,189.0,175.0,286.4,190.0,188.0,pass
+20151020.001_lp_3min-fitcal.h5,kept,present,True,True,True,,50.0,149.0,240.6,147.0,138.0,275.7,149.0,141.0,pass
+20151020.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,178.0,239.5,178.0,176.0,286.4,178.0,176.0,pass
+20151021.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,128.0,239.5,126.0,126.0,286.4,128.0,128.0,pass
+20151021.004_lp_5min-fitcal.h5,kept,present,True,True,True,,6.0,53.0,240.6,53.0,53.0,275.7,53.0,53.0,pass
+20151021.006_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,358.0,239.5,354.0,292.0,286.4,356.0,315.0,pass
+20151023.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,262.0,239.5,261.0,241.0,286.4,261.0,255.0,pass
+20151024.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,207.0,239.5,203.0,182.0,286.4,207.0,186.0,pass
+20151025.001_lp_5min-cal.h5,kept,present,True,True,True,,50.0,81.0,240.6,75.0,74.0,275.7,77.0,76.0,pass
+20151025.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,75.0,239.5,75.0,74.0,286.4,75.0,75.0,pass
+20151026.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,48.0,239.5,48.0,47.0,286.4,48.0,43.0,pass
+20151026.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,70.0,239.5,70.0,70.0,286.4,70.0,70.0,pass
+20151027.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,48.0,239.5,47.0,39.0,286.4,48.0,36.0,pass
+20151027.002_lp_5min-cal.h5,kept,present,True,True,True,,50.0,81.0,240.6,77.0,73.0,275.7,79.0,78.0,pass
+20151027.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,190.0,239.5,189.0,179.0,286.4,188.0,175.0,pass
+20151028.007_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,69.0,240.6,69.0,65.0,264.0,69.0,67.0,pass
+20151029.004_lp_5min-cal.h5,kept,present,True,True,True,,50.0,81.0,240.6,79.0,78.0,275.7,80.0,79.0,pass
+20151029.005_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,83.0,240.6,83.0,83.0,264.0,83.0,83.0,pass
+20151030.004_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,202.0,240.6,201.0,193.0,264.0,202.0,198.0,pass
+20151031.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,202.0,240.6,202.0,197.0,264.0,201.0,199.0,pass
+20151102.001_lp_5min-cal.h5,kept,present,True,True,True,,50.0,81.0,240.6,76.0,56.0,275.7,79.0,59.0,pass
+20151103.001_lp_5min-cal.h5,kept,present,True,True,True,,50.0,35.0,240.6,34.0,34.0,275.7,34.0,34.0,pass
+20151103.003_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,531.0,417.0,264.1,534.0,404.0,pass
+20151104.003_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,529.0,347.0,264.1,537.0,310.0,pass
+20151105.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,531.0,244.0,264.1,529.0,211.0,pass
+20151106.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,531.0,102.0,264.1,537.0,98.0,pass
+20151107.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,50.0,35.0,240.6,31.0,31.0,275.7,33.0,32.0,pass
+20151107.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,537.0,443.0,264.1,533.0,426.0,pass
+20151108.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,527.0,184.0,264.1,529.0,161.0,pass
+20151109.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,536.0,458.0,264.1,537.0,363.0,pass
+20151110.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,50.0,35.0,240.6,34.0,31.0,275.7,35.0,32.0,pass
+20151110.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,522.0,352.0,264.1,536.0,333.0,pass
+20151111.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,50.0,81.0,240.6,79.0,76.0,275.7,80.0,76.0,pass
+20151112.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,50.0,81.0,240.6,79.0,71.0,275.7,81.0,78.0,pass
+20151113.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,50.0,81.0,240.6,81.0,75.0,275.7,81.0,75.0,pass
+20151114.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,50.0,81.0,240.6,81.0,79.0,275.7,80.0,76.0,pass
+20151115.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,50.0,81.0,240.6,80.0,76.0,275.7,81.0,78.0,pass
+20151117.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,25.0,82.0,240.6,81.0,77.0,275.7,82.0,76.0,pass
+20151118.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,25.0,82.0,240.6,81.0,77.0,275.7,82.0,76.0,pass
+20151119.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,25.0,35.0,240.6,34.0,31.0,275.7,35.0,32.0,pass
+20151120.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,25.0,35.0,240.6,34.0,31.0,275.7,35.0,31.0,pass
+20151120.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,25.0,82.0,240.6,81.0,77.0,275.7,81.0,76.0,pass
+20151121.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,25.0,82.0,240.6,76.0,46.0,275.7,76.0,55.0,pass
+20151130.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,143.0,240.6,141.0,141.0,264.1,143.0,143.0,pass
+20151201.004_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,71.0,240.6,69.0,69.0,264.0,69.0,69.0,pass
+20151202.005_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,71.0,240.6,70.0,69.0,264.0,69.0,66.0,pass
+20151203.008_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,76.0,240.6,76.0,76.0,264.0,76.0,76.0,pass
+20151204.004_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,131.0,240.6,129.0,129.0,264.0,130.0,130.0,pass
+20151205.004_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,95.0,240.6,88.0,84.0,264.0,94.0,90.0,pass
+20151206.005_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,107.0,240.6,103.0,101.0,264.0,106.0,103.0,pass
+20151208.001_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,71.0,240.6,69.0,63.0,264.0,69.0,63.0,pass
+20151208.003_lp_5min-cal.h5,kept,present,True,True,True,,4.0,155.0,240.6,152.0,134.0,264.0,153.0,124.0,pass
+20151209.004_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,5109.0,240.6,5067.0,4294.0,264.1,5093.0,4392.0,pass
+20151213.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,119.0,240.6,118.0,98.0,264.0,117.0,101.0,pass
+20151214.006_lp_5min-cal.h5,kept,present,True,True,True,,4.0,155.0,240.6,153.0,148.0,264.0,153.0,149.0,pass
+20151216.006_lp_5min-cal.h5,kept,present,True,True,True,,4.0,215.0,240.6,212.0,163.0,264.0,213.0,157.0,pass
+20151217.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,283.0,240.6,282.0,246.0,264.0,282.0,251.0,pass
+20151218.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,111.0,240.6,110.0,47.0,264.0,104.0,46.0,pass
+20151219.004_lp_5min-cal.h5,kept,present,True,True,True,,4.0,283.0,240.6,277.0,251.0,264.0,281.0,257.0,pass
+20151220.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,283.0,240.6,272.0,268.0,264.0,272.0,263.0,pass
+20151221.002_lp_5min-cal.h5,kept,present,True,True,True,,4.0,119.0,240.6,116.0,112.0,264.0,117.0,106.0,pass
+20151222.001_lp_5min-cal.h5,kept,present,True,True,True,,4.0,477.0,240.6,471.0,431.0,264.0,472.0,438.0,pass
+20151224.001_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,244.0,240.6,238.0,226.0,264.0,238.0,234.0,pass
+20151225.001_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,820.0,240.6,810.0,767.0,264.0,817.0,780.0,pass
+20151228.001_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,511.0,240.6,503.0,394.0,264.0,501.0,389.0,pass
+20151230.001_lp_5min-cal.h5,kept,ok,True,True,True,,4.0,921.0,240.6,898.0,752.0,264.0,907.0,727.0,pass
+20160102.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,526.0,300.0,264.1,530.0,320.0,pass
+20160102.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,149.0,128.0,264.0,153.0,124.0,pass
+20160103.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,533.0,297.0,264.1,531.0,275.0,pass
+20160103.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,134.0,264.0,154.0,136.0,pass
+20160104.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,525.0,164.0,264.1,528.0,155.0,pass
+20160104.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,153.0,124.0,264.0,151.0,117.0,pass
+20160105.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,322.0,240.6,305.0,40.0,264.1,306.0,29.0,pass
+20160105.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,630.0,240.6,604.0,365.0,264.1,603.0,384.0,pass
+20160106.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,450.0,240.6,444.0,428.0,275.7,449.0,418.0,pass
+20160106.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,5.0,576.0,240.6,576.0,576.0,275.7,576.0,576.0,pass
+20160106.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,580.0,240.6,577.0,577.0,275.7,579.0,579.0,pass
+20160107.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,5.0,576.0,240.6,576.0,576.0,275.7,576.0,576.0,pass
+20160107.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,580.0,240.6,574.0,568.0,275.7,578.0,577.0,pass
+20160108.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,5.0,576.0,240.6,576.0,576.0,275.7,576.0,576.0,pass
+20160108.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,580.0,240.6,577.0,566.0,275.7,578.0,555.0,pass
+20160109.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,5.0,576.0,240.6,576.0,576.0,275.7,576.0,576.0,pass
+20160109.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,392.0,240.6,391.0,376.0,275.7,389.0,348.0,pass
+20160111.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,5.0,585.0,241.5,585.0,585.0,276.6,585.0,585.0,pass
+20160111.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,579.0,240.6,577.0,570.0,275.7,579.0,569.0,pass
+20160112.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,5.0,585.0,241.5,583.0,583.0,276.6,585.0,585.0,pass
+20160112.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,131.0,240.6,131.0,126.0,264.0,131.0,128.0,pass
+20160113.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160114.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,119.0,240.6,117.0,105.0,264.0,118.0,99.0,pass
+20160114.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,226.0,240.6,221.0,207.0,264.0,226.0,208.0,pass
+20160116.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,113.0,240.6,112.0,70.0,264.0,107.0,63.0,pass
+20160116.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,618.0,240.6,613.0,452.0,264.0,616.0,454.0,pass
+20160119.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,489.0,240.6,486.0,468.0,264.0,487.0,467.0,pass
+20160120.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,306.0,240.6,301.0,272.0,264.0,305.0,268.0,pass
+20160121.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,375.0,240.6,374.0,291.0,264.0,374.0,287.0,pass
+20160123.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,531.0,433.0,264.1,538.0,438.0,pass
+20160123.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,321.0,240.6,319.0,281.0,264.0,320.0,279.0,pass
+20160124.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,815.0,240.6,797.0,468.0,264.0,800.0,459.0,pass
+20160127.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,517.0,240.6,516.0,410.0,264.0,512.0,406.0,pass
+20160129.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,36.0,240.6,35.0,35.0,275.7,35.0,35.0,pass
+20160130.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,226.0,240.6,219.0,128.0,264.0,219.0,128.0,pass
+20160131.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,693.0,240.6,689.0,653.0,264.0,693.0,654.0,pass
+20160202.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,307.0,240.6,305.0,251.0,264.1,305.0,264.0,pass
+20160202.002_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,240.6,154.0,154.0,264.0,155.0,155.0,pass
+20160203.003_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,240.6,154.0,148.0,264.0,154.0,151.0,pass
+20160204.001_lp_1min-fitcal.h5,kept,present,True,True,True,,23.0,543.0,240.6,531.0,371.0,264.1,540.0,400.0,pass
+20160204.003_lp_5min-fitcal.h5,kept,present,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160205.001_lp_5min-fitcal.h5,kept,present,True,True,True,,4.0,155.0,240.6,153.0,152.0,264.0,155.0,153.0,pass
+20160205.002_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,2053.0,240.6,2028.0,1876.0,264.1,2047.0,1977.0,pass
+20160207.003_lp_1min-fitcal.h5,kept,present,True,True,True,,11.0,723.0,240.6,714.0,564.0,264.1,712.0,558.0,pass
+20160207.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,2505.0,240.6,2465.0,2345.0,264.1,2492.0,2366.0,pass
+20160209.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,464.0,240.6,464.0,464.0,264.1,464.0,464.0,pass
+20160210.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,753.0,240.6,741.0,605.0,264.1,750.0,661.0,pass
+20160210.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,119.0,240.6,119.0,119.0,264.0,119.0,119.0,pass
+20160211.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,539.0,539.0,264.1,541.0,537.0,pass
+20160211.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,154.0,144.0,264.0,155.0,148.0,pass
+20160212.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,525.0,453.0,264.1,538.0,465.0,pass
+20160212.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,2776.0,240.6,2759.0,2518.0,264.0,2764.0,2563.0,pass
+20160222.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160223.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,1246.0,240.6,1237.0,1031.0,264.0,1236.0,1051.0,pass
+20160301.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,467.0,240.6,456.0,295.0,264.1,462.0,382.0,pass
+20160301.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,155.0,155.0,pass
+20160302.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,528.0,339.0,264.1,527.0,378.0,pass
+20160302.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,153.0,264.0,155.0,154.0,pass
+20160303.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,527.0,320.0,264.1,530.0,365.0,pass
+20160303.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160304.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,71.0,240.6,71.0,71.0,264.0,71.0,71.0,pass
+20160304.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,521.0,206.0,264.1,524.0,236.0,pass
+20160304.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,34.0,240.6,34.0,34.0,264.0,34.0,34.0,pass
+20160304.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,120.0,240.6,120.0,120.0,264.0,120.0,120.0,pass
+20160305.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,530.0,408.0,264.1,542.0,473.0,pass
+20160305.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,671.0,240.6,671.0,670.0,264.1,671.0,671.0,pass
+20160306.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,523.0,292.0,264.1,528.0,352.0,pass
+20160306.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,152.0,149.0,264.0,154.0,147.0,pass
+20160307.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,208.0,240.6,201.0,141.0,264.1,205.0,118.0,pass
+20160307.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,98.0,240.6,96.0,94.0,264.1,98.0,93.0,pass
+20160307.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,83.0,240.6,83.0,83.0,264.0,83.0,83.0,pass
+20160308.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,98.0,240.6,97.0,70.0,264.1,95.0,84.0,pass
+20160308.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,202.0,240.6,201.0,194.0,264.0,202.0,198.0,pass
+20160309.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,244.0,240.6,244.0,234.0,264.0,243.0,235.0,pass
+20160310.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,95.0,240.6,95.0,95.0,264.0,95.0,95.0,pass
+20160311.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,528.0,513.0,264.1,536.0,516.0,pass
+20160311.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,154.0,141.0,264.0,155.0,143.0,pass
+20160312.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,524.0,258.0,264.1,520.0,289.0,pass
+20160312.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,107.0,240.6,107.0,107.0,264.0,107.0,107.0,pass
+20160313.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,513.0,228.0,264.1,526.0,262.0,pass
+20160313.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,36.0,240.6,36.0,36.0,264.0,36.0,36.0,pass
+20160313.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,578.0,240.6,575.0,546.0,264.1,577.0,561.0,pass
+20160314.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,385.0,240.6,382.0,368.0,264.1,384.0,383.0,pass
+20160314.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,697.0,240.6,696.0,696.0,264.1,696.0,696.0,pass
+20160315.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,131.0,240.6,130.0,130.0,264.1,129.0,129.0,pass
+20160315.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,154.0,240.6,151.0,148.0,264.1,153.0,151.0,pass
+20160315.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,92.0,240.6,88.0,88.0,264.1,91.0,89.0,pass
+20160315.008_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,130.0,240.6,127.0,81.0,264.1,130.0,104.0,pass
+20160315.012_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,105.0,240.6,101.0,101.0,264.1,104.0,104.0,pass
+20160315.014_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,73.0,240.6,73.0,73.0,264.1,73.0,73.0,pass
+20160315.016_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,47.0,240.6,47.0,47.0,264.1,47.0,47.0,pass
+20160315.018_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,94.0,240.6,94.0,94.0,264.1,94.0,94.0,pass
+20160315.020_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,151.0,240.6,151.0,151.0,264.1,151.0,151.0,pass
+20160316.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,105.0,240.6,105.0,105.0,264.1,105.0,105.0,pass
+20160316.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,149.0,240.6,142.0,122.0,264.1,143.0,127.0,pass
+20160316.008_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,175.0,240.6,173.0,173.0,264.1,173.0,173.0,pass
+20160316.010_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,95.0,240.6,93.0,93.0,264.1,94.0,93.0,pass
+20160316.012_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,105.0,240.6,102.0,98.0,264.1,104.0,100.0,pass
+20160316.016_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,53.0,240.6,53.0,53.0,264.1,53.0,53.0,pass
+20160316.018_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,178.0,240.6,178.0,178.0,264.1,178.0,178.0,pass
+20160316.020_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,249.0,240.6,249.0,249.0,264.1,249.0,249.0,pass
+20160317.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,49.0,240.6,49.0,49.0,264.1,49.0,49.0,pass
+20160317.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,245.0,240.6,245.0,234.0,264.1,244.0,237.0,pass
+20160317.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,199.0,240.6,192.0,187.0,264.1,195.0,190.0,pass
+20160317.008_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,181.0,240.6,178.0,175.0,264.1,180.0,178.0,pass
+20160317.015_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,161.0,240.6,161.0,161.0,264.1,161.0,161.0,pass
+20160317.017_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,529.0,240.6,521.0,486.0,264.1,518.0,488.0,pass
+20160318.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,385.0,240.6,382.0,381.0,264.1,381.0,380.0,pass
+20160318.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,239.0,240.6,239.0,239.0,264.1,239.0,239.0,pass
+20160318.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,137.0,240.6,136.0,128.0,264.0,137.0,129.0,pass
+20160319.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,89.0,240.6,88.0,85.0,264.0,89.0,88.0,pass
+20160319.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,189.0,240.6,188.0,173.0,264.0,188.0,175.0,pass
+20160320.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,82.0,240.6,82.0,50.0,264.0,82.0,50.0,pass
+20160320.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,192.0,240.6,192.0,191.0,264.0,192.0,191.0,pass
+20160321.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,89.0,240.6,88.0,84.0,264.0,89.0,88.0,pass
+20160321.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,313.0,240.6,311.0,308.0,264.0,313.0,311.0,pass
+20160322.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160323.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,214.0,240.6,214.0,201.0,264.0,214.0,209.0,pass
+20160323.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,797.0,240.6,789.0,670.0,264.0,794.0,701.0,pass
+20160326.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,582.0,240.6,578.0,525.0,264.0,579.0,536.0,pass
+20160328.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,213.0,240.6,206.0,199.0,264.0,211.0,208.0,pass
+20160329.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,1676.0,240.6,1662.0,1503.0,264.0,1670.0,1541.0,pass
+20160404.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160405.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,113.0,240.6,113.0,103.0,264.0,112.0,104.0,pass
+20160405.008_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,176.0,240.6,176.0,176.0,264.0,176.0,176.0,pass
+20160406.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,133.0,240.6,131.0,130.0,264.0,133.0,132.0,pass
+20160406.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,129.0,240.6,129.0,129.0,264.0,129.0,129.0,pass
+20160407.010_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,227.0,240.6,223.0,220.0,264.0,227.0,225.0,pass
+20160408.015_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,218.0,240.6,218.0,218.0,264.0,217.0,217.0,pass
+20160409.014_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,227.0,240.6,226.0,221.0,264.0,227.0,225.0,pass
+20160410.014_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,227.0,240.6,227.0,227.0,264.0,227.0,227.0,pass
+20160411.014_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,227.0,240.6,226.0,219.0,264.0,227.0,223.0,pass
+20160412.012_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,227.0,240.6,224.0,224.0,264.0,227.0,227.0,pass
+20160413.014_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,227.0,240.6,223.0,217.0,264.0,225.0,221.0,pass
+20160414.013_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,227.0,240.6,222.0,222.0,264.0,227.0,227.0,pass
+20160415.014_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,2049.0,240.6,2029.0,1956.0,264.0,2041.0,1996.0,pass
+20160423.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,357.0,240.6,356.0,354.0,264.0,357.0,355.0,pass
+20160424.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,527.0,476.0,264.1,529.0,481.0,pass
+20160424.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,152.0,152.0,264.0,155.0,155.0,pass
+20160425.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,529.0,441.0,264.1,533.0,469.0,pass
+20160425.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,155.0,155.0,pass
+20160426.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,528.0,461.0,264.1,536.0,494.0,pass
+20160426.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,154.0,264.0,155.0,154.0,pass
+20160427.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,522.0,396.0,264.1,532.0,463.0,pass
+20160427.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,2152.0,240.6,2143.0,2137.0,264.0,2150.0,2149.0,pass
+20160505.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,493.0,240.6,485.0,465.0,264.1,482.0,469.0,pass
+20160505.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,167.0,240.6,167.0,167.0,264.0,167.0,167.0,pass
+20160506.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,532.0,501.0,264.1,534.0,503.0,pass
+20160506.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,155.0,155.0,pass
+20160507.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,532.0,516.0,264.1,537.0,522.0,pass
+20160508.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,71.0,240.6,69.0,69.0,264.0,71.0,71.0,pass
+20160508.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,535.0,496.0,264.1,529.0,486.0,pass
+20160508.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,479.0,240.6,474.0,473.0,264.0,477.0,477.0,pass
+20160510.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,256.0,240.6,254.0,253.0,264.0,256.0,255.0,pass
+20160511.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,186.0,240.6,185.0,185.0,264.0,186.0,185.0,pass
+20160512.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,228.0,240.6,228.0,228.0,264.0,228.0,228.0,pass
+20160513.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,63.0,240.6,63.0,63.0,264.0,63.0,63.0,pass
+20160514.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,202.0,240.6,202.0,202.0,264.0,200.0,199.0,pass
+20160515.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,256.0,240.6,254.0,254.0,264.0,255.0,254.0,pass
+20160516.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,146.0,240.6,143.0,143.0,264.0,145.0,144.0,pass
+20160517.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,83.0,240.6,83.0,83.0,264.0,83.0,83.0,pass
+20160517.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,281.0,240.6,281.0,281.0,264.0,281.0,281.0,pass
+20160518.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,281.0,240.6,280.0,280.0,264.0,281.0,281.0,pass
+20160519.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,281.0,240.6,281.0,281.0,264.0,281.0,281.0,pass
+20160520.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,653.0,240.6,648.0,648.0,264.0,652.0,652.0,pass
+20160522.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160523.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,2562.0,240.6,2561.0,2561.0,264.0,2562.0,2562.0,pass
+20160601.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,1500.0,240.6,1498.0,1498.0,264.0,1498.0,1498.0,pass
+20160606.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,154.0,153.0,264.0,155.0,154.0,pass
+20160607.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,530.0,529.0,264.1,534.0,534.0,pass
+20160607.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,155.0,155.0,pass
+20160608.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,444.0,240.6,442.0,441.0,264.1,443.0,442.0,pass
+20160608.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,59.0,240.6,59.0,59.0,275.7,59.0,59.0,pass
+20160609.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,540.0,540.0,264.1,541.0,541.0,pass
+20160609.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,154.0,264.0,154.0,154.0,pass
+20160610.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,542.0,539.0,264.1,542.0,539.0,pass
+20160610.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,268.0,240.6,268.0,268.0,264.0,268.0,268.0,pass
+20160611.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,28.0,240.6,28.0,28.0,264.0,27.0,27.0,pass
+20160612.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,450.0,240.6,450.0,450.0,264.0,450.0,450.0,pass
+20160613.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,262.0,240.6,262.0,262.0,264.0,262.0,262.0,pass
+20160614.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,523.0,240.6,523.0,523.0,264.0,523.0,523.0,pass
+20160617.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,115.0,240.6,115.0,115.0,264.0,115.0,115.0,pass
+20160617.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,55.0,240.6,55.0,55.0,264.0,55.0,55.0,pass
+20160617.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,59.0,240.6,59.0,59.0,264.0,59.0,59.0,pass
+20160618.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,69.0,240.6,68.0,67.0,264.0,68.0,65.0,pass
+20160618.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,73.0,240.6,73.0,73.0,264.0,73.0,73.0,pass
+20160618.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,206.0,240.6,206.0,206.0,264.0,205.0,205.0,pass
+20160619.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,37.0,240.6,37.0,37.0,264.0,37.0,37.0,pass
+20160620.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,280.0,240.6,280.0,280.0,264.0,280.0,280.0,pass
+20160621.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,224.0,240.6,224.0,224.0,264.0,224.0,224.0,pass
+20160622.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,110.0,240.6,110.0,110.0,264.0,110.0,110.0,pass
+20160623.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,50.0,240.6,50.0,50.0,264.0,50.0,50.0,pass
+20160623.008_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,259.0,240.6,258.0,258.0,264.0,259.0,259.0,pass
+20160624.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,244.0,240.6,243.0,243.0,264.0,244.0,244.0,pass
+20160625.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,237.0,240.6,228.0,228.0,264.0,188.0,188.0,pass
+20160626.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,36.0,240.6,36.0,36.0,264.0,36.0,36.0,pass
+20160626.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,280.0,240.6,278.0,275.0,264.0,278.0,277.0,pass
+20160627.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,280.0,240.6,280.0,280.0,264.0,280.0,280.0,pass
+20160628.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,154.0,240.6,154.0,154.0,264.0,154.0,154.0,pass
+20160628.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,126.0,240.6,126.0,126.0,264.0,126.0,126.0,pass
+20160629.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,243.0,240.6,243.0,243.0,264.0,243.0,243.0,pass
+20160630.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,37.0,240.6,37.0,36.0,264.0,37.0,37.0,pass
+20160630.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160701.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,21.0,240.6,21.0,21.0,264.0,21.0,21.0,pass
+20160701.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,271.0,240.6,267.0,259.0,264.1,269.0,265.0,pass
+20160701.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,255.0,240.6,253.0,249.0,264.1,252.0,245.0,pass
+20160701.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,154.0,154.0,264.0,155.0,155.0,pass
+20160702.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,268.0,240.6,267.0,266.0,264.1,267.0,263.0,pass
+20160702.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,258.0,240.6,255.0,254.0,264.1,255.0,254.0,pass
+20160702.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,154.0,154.0,264.0,155.0,154.0,pass
+20160703.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,265.0,240.6,259.0,252.0,264.1,256.0,250.0,pass
+20160703.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,286.0,240.6,286.0,286.0,275.7,286.0,286.0,pass
+20160703.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,143.0,240.6,143.0,143.0,264.0,143.0,143.0,pass
+20160704.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,261.0,240.6,255.0,234.0,264.1,258.0,243.0,pass
+20160704.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,265.0,240.6,261.0,261.0,264.1,261.0,260.0,pass
+20160704.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,83.0,240.6,83.0,83.0,264.0,83.0,83.0,pass
+20160707.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,167.0,240.6,167.0,167.0,264.0,167.0,167.0,pass
+20160708.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,79.0,240.6,79.0,79.0,264.0,78.0,78.0,pass
+20160708.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160709.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,130.0,240.6,130.0,130.0,264.0,130.0,130.0,pass
+20160710.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,121.0,240.6,121.0,121.0,264.0,121.0,121.0,pass
+20160710.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,281.0,240.6,280.0,280.0,264.0,280.0,280.0,pass
+20160711.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,281.0,240.6,281.0,281.0,264.0,281.0,281.0,pass
+20160712.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,128.0,240.6,128.0,128.0,264.0,128.0,128.0,pass
+20160713.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,127.0,240.6,127.0,127.0,264.0,127.0,127.0,pass
+20160714.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,147.0,240.6,147.0,147.0,264.0,147.0,146.0,pass
+20160715.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,99.0,240.6,99.0,99.0,264.0,99.0,99.0,pass
+20160716.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,281.0,240.6,281.0,281.0,264.0,280.0,279.0,pass
+20160717.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,40.0,240.6,40.0,40.0,264.0,40.0,39.0,pass
+20160718.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,149.0,240.6,149.0,149.0,264.0,149.0,149.0,pass
+20160719.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,155.0,155.0,pass
+20160720.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,209.0,240.6,203.0,179.0,264.1,197.0,171.0,pass
+20160720.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,317.0,240.6,311.0,295.0,264.1,308.0,292.0,pass
+20160720.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,155.0,155.0,pass
+20160721.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,205.0,240.6,202.0,201.0,264.1,205.0,205.0,pass
+20160721.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,321.0,240.6,311.0,296.0,264.1,312.0,308.0,pass
+20160721.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,158.0,240.6,158.0,158.0,264.0,158.0,158.0,pass
+20160722.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,190.0,240.6,186.0,135.0,264.1,185.0,153.0,pass
+20160722.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,324.0,240.6,316.0,307.0,264.1,318.0,308.0,pass
+20160723.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,194.0,240.6,193.0,193.0,264.0,194.0,194.0,pass
+20160724.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,299.0,240.6,298.0,298.0,264.0,297.0,297.0,pass
+20160726.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,413.0,240.6,412.0,412.0,264.1,412.0,412.0,pass
+20160726.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,247.0,240.6,247.0,247.0,264.0,247.0,247.0,pass
+20160727.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,1035.0,240.6,1035.0,1021.0,264.0,1034.0,1025.0,pass
+20160731.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,456.0,240.6,456.0,454.0,264.0,455.0,453.0,pass
+20160802.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,530.0,416.0,264.1,525.0,421.0,pass
+20160802.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,107.0,240.6,107.0,107.0,264.0,107.0,107.0,pass
+20160803.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,370.0,240.6,366.0,301.0,264.1,360.0,254.0,pass
+20160803.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,49.0,240.6,48.0,48.0,264.1,49.0,44.0,pass
+20160804.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,529.0,490.0,264.1,532.0,484.0,pass
+20160804.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,139.0,240.6,139.0,139.0,264.0,139.0,139.0,pass
+20160805.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,533.0,459.0,264.1,536.0,458.0,pass
+20160807.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,529.0,390.0,264.1,533.0,431.0,pass
+20160807.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,154.0,154.0,pass
+20160808.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,529.0,415.0,264.1,528.0,447.0,pass
+20160808.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,155.0,264.0,155.0,155.0,pass
+20160809.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,193.0,240.6,186.0,131.0,264.1,185.0,127.0,pass
+20160809.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,86.0,240.6,82.0,77.0,264.1,86.0,77.0,pass
+20160809.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,49.0,240.6,45.0,44.0,264.1,49.0,43.0,pass
+20160809.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160810.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,71.0,240.6,71.0,71.0,264.0,71.0,71.0,pass
+20160810.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,190.0,240.6,189.0,182.0,264.1,187.0,181.0,pass
+20160810.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,330.0,240.6,321.0,294.0,264.1,326.0,299.0,pass
+20160810.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,81.0,240.6,81.0,81.0,264.0,81.0,81.0,pass
+20160811.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,147.0,240.6,147.0,146.0,264.0,147.0,145.0,pass
+20160812.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,503.0,240.6,502.0,496.0,264.0,502.0,501.0,pass
+20160814.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,312.0,240.6,311.0,296.0,264.0,312.0,308.0,pass
+20160815.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,87.0,240.6,87.0,87.0,264.0,87.0,87.0,pass
+20160816.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,389.0,240.6,386.0,368.0,264.0,389.0,373.0,pass
+20160817.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,272.0,240.6,269.0,259.0,264.0,272.0,272.0,pass
+20160818.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,424.0,240.6,423.0,422.0,264.0,424.0,424.0,pass
+20160820.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,68.0,240.6,68.0,41.0,264.0,68.0,53.0,pass
+20160820.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,73.0,240.6,73.0,73.0,264.0,73.0,73.0,pass
+20160821.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,47.0,240.6,47.0,47.0,264.0,47.0,47.0,pass
+20160822.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,157.0,240.6,156.0,142.0,264.0,157.0,143.0,pass
+20160823.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,237.0,240.6,235.0,227.0,264.0,236.0,232.0,pass
+20160824.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,280.0,240.6,278.0,272.0,264.0,279.0,274.0,pass
+20160825.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,74.0,240.6,74.0,71.0,264.0,73.0,69.0,pass
+20160825.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160826.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,240.0,240.6,239.0,232.0,264.0,238.0,235.0,pass
+20160827.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,279.0,240.6,276.0,260.0,264.0,277.0,262.0,pass
+20160828.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,279.0,240.6,279.0,272.0,264.0,279.0,278.0,pass
+20160830.011_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,166.0,240.6,166.0,146.0,264.0,166.0,147.0,pass
+20160831.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,82.0,240.6,81.0,81.0,264.0,82.0,82.0,pass
+20160831.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,138.0,240.6,138.0,137.0,264.0,136.0,136.0,pass
+20160902.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,173.0,240.6,167.0,164.0,264.0,172.0,169.0,pass
+20160903.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,157.0,240.6,154.0,152.0,264.0,157.0,153.0,pass
+20160904.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,528.0,432.0,264.1,531.0,417.0,pass
+20160904.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,153.0,149.0,264.0,154.0,151.0,pass
+20160905.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,517.0,311.0,264.1,522.0,336.0,pass
+20160905.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,154.0,152.0,264.0,154.0,153.0,pass
+20160906.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,525.0,250.0,264.1,513.0,251.0,pass
+20160907.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,65.0,240.6,65.0,62.0,264.0,65.0,64.0,pass
+20160907.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,522.0,275.0,264.1,514.0,262.0,pass
+20160907.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,361.0,240.6,358.0,355.0,264.0,360.0,359.0,pass
+20160908.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,132.0,240.6,130.0,116.0,264.0,132.0,120.0,pass
+20160909.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,93.0,240.6,93.0,93.0,264.0,93.0,93.0,pass
+20160909.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,634.0,240.6,630.0,572.0,264.0,632.0,587.0,pass
+20160912.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,413.0,240.6,410.0,375.0,264.0,409.0,371.0,pass
+20160914.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,206.0,240.6,205.0,199.0,264.0,206.0,199.0,pass
+20160915.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,164.0,240.6,164.0,164.0,264.0,164.0,164.0,pass
+20160916.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,206.0,240.6,205.0,168.0,264.0,203.0,166.0,pass
+20160917.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,206.0,240.6,206.0,163.0,264.0,203.0,165.0,pass
+20160918.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,162.0,240.6,162.0,162.0,264.0,162.0,162.0,pass
+20160919.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,206.0,240.6,205.0,204.0,264.0,205.0,204.0,pass
+20160920.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,206.0,240.6,206.0,180.0,264.0,206.0,181.0,pass
+20160921.008_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160922.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,206.0,240.6,205.0,159.0,264.0,206.0,170.0,pass
+20160923.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,131.0,240.6,127.0,82.0,264.0,126.0,88.0,pass
+20160923.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,73.0,240.6,73.0,73.0,264.0,73.0,73.0,pass
+20160924.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,510.0,193.0,264.1,519.0,233.0,pass
+20160925.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,176.0,240.6,174.0,160.0,264.1,176.0,172.0,pass
+20160925.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,132.0,240.6,132.0,131.0,264.0,132.0,130.0,pass
+20160926.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,529.0,436.0,264.1,530.0,380.0,pass
+20160926.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,132.0,240.6,130.0,130.0,264.0,131.0,131.0,pass
+20160927.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,526.0,351.0,264.1,517.0,279.0,pass
+20160927.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,131.0,240.6,129.0,129.0,264.0,130.0,130.0,pass
+20160928.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,112.0,240.6,112.0,112.0,264.0,110.0,102.0,pass
+20160928.007_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,408.0,240.6,402.0,402.0,264.1,406.0,406.0,pass
+20160929.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,120.0,240.6,118.0,108.0,264.1,116.0,107.0,pass
+20160929.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,171.0,240.6,166.0,153.0,264.1,165.0,145.0,pass
+20160929.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,3021.0,240.6,2931.0,2453.0,264.1,2943.0,2335.0,pass
+20161001.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,831.0,240.6,823.0,755.0,264.0,828.0,747.0,pass
+20161004.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,274.0,240.6,272.0,225.0,264.0,270.0,211.0,pass
+20161006.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,1242.0,240.6,1234.0,978.0,264.0,1233.0,990.0,pass
+20161010.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,170.0,240.6,169.0,167.0,275.7,170.0,168.0,pass
+20161010.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,231.0,240.6,228.0,210.0,264.0,228.0,217.0,pass
+20161011.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,253.0,240.6,251.0,193.0,264.0,252.0,192.0,pass
+20161012.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,253.0,240.6,252.0,246.0,264.0,253.0,248.0,pass
+20161013.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,210.0,240.6,207.0,206.0,275.7,210.0,207.0,pass
+20161013.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,942.0,240.6,915.0,907.0,264.1,917.0,886.0,pass
+20161014.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,86.0,240.6,76.0,74.0,264.1,85.0,67.0,pass
+20161014.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,1098.0,240.6,1075.0,911.0,264.1,1069.0,872.0,pass
+20161015.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,86.0,240.6,83.0,81.0,264.1,82.0,77.0,pass
+20161015.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,370.0,240.6,359.0,288.0,264.1,358.0,296.0,pass
+20161016.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,237.0,240.6,237.0,237.0,275.7,237.0,237.0,pass
+20161016.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,215.0,240.6,215.0,203.0,264.0,214.0,202.0,pass
+20161017.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,253.0,240.6,252.0,222.0,264.0,252.0,224.0,pass
+20161019.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,254.0,240.6,249.0,215.0,275.7,252.0,223.0,pass
+20161019.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,212.0,240.6,212.0,177.0,264.0,212.0,175.0,pass
+20161021.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,92.0,240.6,91.0,85.0,264.0,92.0,81.0,pass
+20161021.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,253.0,240.6,253.0,170.0,264.0,250.0,167.0,pass
+20161022.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,208.0,240.6,208.0,207.0,275.7,208.0,207.0,pass
+20161022.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,210.0,240.6,210.0,185.0,264.0,210.0,185.0,pass
+20161023.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,253.0,240.6,253.0,240.0,264.0,253.0,247.0,pass
+20161024.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,235.0,240.6,231.0,229.0,264.0,235.0,230.0,pass
+20161025.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,74.0,240.6,68.0,68.0,264.1,70.0,58.0,pass
+20161025.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,337.0,240.6,329.0,309.0,264.1,330.0,283.0,pass
+20161025.011_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,141.0,240.6,137.0,128.0,264.0,137.0,130.0,pass
+20161026.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,82.0,240.6,77.0,64.0,264.1,79.0,44.0,pass
+20161026.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,340.0,240.6,326.0,232.0,264.1,326.0,201.0,pass
+20161026.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,153.0,146.0,264.0,155.0,147.0,pass
+20161027.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,67.0,240.6,66.0,62.0,264.1,67.0,53.0,pass
+20161027.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,82.0,240.6,77.0,60.0,264.1,72.0,31.0,pass
+20161027.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,344.0,240.6,321.0,188.0,264.1,333.0,128.0,pass
+20161027.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,153.0,141.0,264.0,155.0,135.0,pass
+20161028.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,347.0,240.6,335.0,172.0,264.1,330.0,112.0,pass
+20161028.011_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,148.0,240.6,148.0,148.0,264.0,148.0,147.0,pass
+20161029.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,350.0,240.6,329.0,168.0,264.1,334.0,129.0,pass
+20161029.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,144.0,264.0,154.0,142.0,pass
+20161030.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,57.0,240.6,54.0,43.0,264.1,55.0,43.0,pass
+20161030.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,354.0,240.6,340.0,142.0,264.1,343.0,82.0,pass
+20161030.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,152.0,128.0,264.0,153.0,126.0,pass
+20161031.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,216.0,240.6,213.0,181.0,264.0,215.0,168.0,pass
+20161101.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,242.0,240.6,240.0,194.0,264.0,239.0,184.0,pass
+20161102.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,266.0,240.6,261.0,247.0,275.7,260.0,238.0,pass
+20161102.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,262.0,240.6,261.0,237.0,264.0,260.0,235.0,pass
+20161103.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,71.0,240.6,70.0,54.0,264.0,71.0,50.0,pass
+20161104.001_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,131.0,240.6,130.0,103.0,264.0,130.0,97.0,pass
+20161104.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,244.0,240.6,240.0,150.0,264.0,241.0,140.0,pass
+20161105.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,159.0,240.6,157.0,137.0,275.7,159.0,96.0,pass
+20161105.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,219.0,240.6,216.0,143.0,264.0,216.0,132.0,pass
+20161106.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,273.0,240.6,269.0,183.0,264.0,267.0,186.0,pass
+20161108.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,554.0,240.6,528.0,225.0,264.1,528.0,209.0,pass
+20161108.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,1186.0,240.6,1164.0,889.0,264.1,1164.0,885.0,pass
+20161109.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,380.0,240.6,380.0,377.0,264.1,380.0,379.0,pass
+20161109.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,167.0,240.6,165.0,124.0,264.0,165.0,124.0,pass
+20161110.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,146.0,240.6,145.0,145.0,275.7,145.0,141.0,pass
+20161110.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,123.0,240.6,123.0,122.0,264.0,123.0,123.0,pass
+20161110.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,134.0,240.6,134.0,85.0,264.0,133.0,84.0,pass
+20161111.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,157.0,240.6,157.0,119.0,264.0,157.0,121.0,pass
+20161112.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,105.0,240.6,105.0,88.0,264.0,105.0,86.0,pass
+20161112.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,257.0,240.6,253.0,202.0,264.0,257.0,204.0,pass
+20161113.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,179.0,240.6,178.0,178.0,275.7,179.0,172.0,pass
+20161113.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,266.0,240.6,262.0,198.0,264.0,262.0,194.0,pass
+20161114.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,273.0,240.6,272.0,188.0,264.0,273.0,172.0,pass
+20161115.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,138.0,240.6,138.0,110.0,264.0,138.0,105.0,pass
+20161116.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,212.0,240.6,211.0,195.0,275.7,212.0,188.0,pass
+20161116.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,256.0,240.6,249.0,118.0,264.0,244.0,117.0,pass
+20161117.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20161119.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,249.0,240.6,238.0,124.0,264.0,238.0,120.0,pass
+20161120.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,1.0,29.0,240.6,29.0,29.0,264.1,29.0,29.0,pass
+20161120.006_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,210.0,240.6,209.0,184.0,264.0,209.0,179.0,pass
+20161121.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,155.0,129.0,264.0,155.0,121.0,pass
+20161122.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,536.0,273.0,264.1,535.0,258.0,pass
+20161122.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,11.0,671.0,240.6,666.0,579.0,264.1,670.0,589.0,pass
+20161123.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,530.0,127.0,264.1,531.0,57.0,pass
+20161123.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,155.0,240.6,154.0,129.0,264.0,155.0,120.0,pass
+20161124.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,535.0,378.0,264.1,537.0,250.0,pass
+20161124.002_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,202.0,240.6,200.0,172.0,264.0,200.0,161.0,pass
+20161125.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,116.0,240.6,115.0,115.0,275.7,116.0,92.0,pass
+20161125.003_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,261.0,240.6,259.0,167.0,264.0,259.0,139.0,pass
+20161126.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,261.0,240.6,261.0,178.0,264.0,259.0,163.0,pass
+20161127.004_lp_5min-fitcal.h5,kept,ok,True,True,True,,4.0,261.0,240.6,258.0,132.0,264.0,259.0,123.0,pass
+20161201.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,54.0,3390.0,240.6,3132.0,1076.0,264.1,3139.0,1010.0,pass
+20161204.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1133.0,240.6,1057.0,430.0,264.0,1072.0,390.0,pass
+20161206.011_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,57.0,240.6,57.0,48.0,264.0,57.0,45.0,pass
+20161206.013_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,275.0,240.6,274.0,174.0,264.0,275.0,175.0,pass
+20161207.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,408.0,240.6,402.0,146.0,264.0,390.0,75.0,pass
+20161207.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161207.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,256.0,240.6,254.0,181.0,264.0,256.0,179.0,pass
+20161209.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,347.0,240.6,336.0,81.0,264.0,336.0,46.0,pass
+20161209.007_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,34.0,240.6,34.0,34.0,275.7,34.0,34.0,pass
+20161209.008_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,701.0,240.6,696.0,360.0,264.0,683.0,294.0,pass
+20161211.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,115.0,240.6,113.0,112.0,275.7,115.0,99.0,pass
+20161211.006_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1131.0,240.6,1099.0,399.0,264.0,1094.0,349.0,pass
+20161212.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1131.0,240.6,1101.0,391.0,264.0,1094.0,349.0,pass
+20161213.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,991.0,240.6,951.0,345.0,264.0,954.0,295.0,pass
+20161214.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1131.0,240.6,1076.0,321.0,264.0,1075.0,248.0,pass
+20161215.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1131.0,240.6,1066.0,306.0,264.0,1071.0,251.0,pass
+20161216.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1001.0,240.6,952.0,303.0,264.0,951.0,198.0,pass
+20161217.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1131.0,240.6,1109.0,539.0,264.0,1105.0,434.0,pass
+20161218.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1131.0,240.6,1090.0,397.0,264.0,1101.0,258.0,pass
+20161219.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,400.0,240.6,379.0,46.0,264.0,389.0,29.0,pass
+20161219.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,622.0,240.6,603.0,269.0,264.0,598.0,176.0,pass
+20161220.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,237.0,240.6,237.0,237.0,275.7,237.0,236.0,pass
+20161220.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1120.0,240.6,1084.0,362.0,264.0,1096.0,289.0,pass
+20161221.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1130.0,240.6,1104.0,442.0,264.0,1102.0,323.0,pass
+20161222.004_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,996.0,240.6,971.0,240.0,264.0,963.0,167.0,pass
+20161223.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,246.0,240.6,244.0,242.0,275.7,244.0,204.0,pass
+20161223.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1037.0,240.6,915.0,278.0,264.0,918.0,226.0,pass
+20161224.005_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,727.0,240.6,714.0,314.0,264.0,712.0,218.0,pass
+20161226.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,265.0,240.6,264.0,261.0,275.7,263.0,211.0,pass
+20161226.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,1132.0,240.6,1112.0,400.0,264.0,1107.0,322.0,pass
+20161227.005_lp_5min-fitcal.h5,kept,ok,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20161228.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,543.0,240.6,520.0,78.0,264.1,532.0,16.0,pass
+20161228.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,669.0,240.6,645.0,308.0,264.0,647.0,246.0,pass
+20161229.001_lp_1min-fitcal.h5,kept,ok,True,True,True,,23.0,290.0,240.6,288.0,169.0,275.7,289.0,133.0,pass
+20161229.002_lp_1min-fitcal.h5,kept,ok,True,True,True,,5.0,240.0,240.6,239.0,239.0,275.7,239.0,239.0,pass
+20161229.003_lp_1min-fitcal.h5,kept,ok,True,True,True,,4.0,514.0,240.6,502.0,308.0,264.0,503.0,216.0,pass
+20140103.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,47.0,240.6,46.0,45.0,264.1,46.0,46.0,pass
+20140107.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,70.0,70.0,275.7,70.0,70.0,pass
+20140109.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,16.0,240.6,15.0,15.0,264.1,15.0,15.0,pass
+20140111.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,47.0,240.6,46.0,35.0,264.1,46.0,42.0,pass
+20140205.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,6.0,68.0,240.6,67.0,67.0,275.7,67.0,67.0,pass
+20140207.002_lp_1min-cal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,5.0,,,,,,,,R1
+20140217.012_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,171.0,240.6,165.0,145.0,264.1,166.0,150.0,pass
+20140220.010_lp_3min-cal.h5,dropped,screened_deleted,True,True,True,,11.0,270.0,240.6,261.0,258.0,264.1,264.0,262.0,pass
+20140222.004_lp_3min-cal.h5,dropped,screened_deleted,True,True,True,,11.0,231.0,240.6,226.0,223.0,264.1,227.0,226.0,pass
+20140308.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,25.0,240.6,25.0,25.0,264.1,25.0,25.0,pass
+20140308.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,27.0,240.6,23.0,22.0,264.1,22.0,22.0,pass
+20140308.011_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,36.0,240.6,35.0,30.0,264.1,35.0,34.0,pass
+20140308.014_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,6.0,70.0,240.6,66.0,66.0,275.7,66.0,66.0,pass
+20140328.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,37.0,240.6,37.0,37.0,264.1,37.0,37.0,pass
+20140901.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,58.0,240.6,56.0,56.0,264.1,55.0,55.0,pass
+20140922.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,59.0,240.6,58.0,58.0,264.1,58.0,58.0,pass
+20140923.003_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,61.0,240.6,60.0,60.0,264.1,59.0,59.0,pass
+20150107.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,205.0,239.2,198.0,198.0,286.1,205.0,205.0,pass
+20150109.001_lp_5min-cal.h5,dropped,screened_deleted,False,True,False,"unreadable: RuntimeError: Unable to synchronously check link existence (addr overflow, addr = 7622440, size = 328, eoa = 7622440)",4.0,,,,,,,,unreadable
+20150109.003_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,154.0,pass
+20150117.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,98.0,240.6,96.0,20.0,275.8,97.0,14.0,pass
+20150117.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,197.0,240.6,185.0,0.0,275.8,195.0,3.0,pass
+20150122.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,239.5,10.0,2.0,286.4,10.0,4.0,pass
+20150123.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,239.5,4.0,3.0,286.4,5.0,5.0,pass
+20150209.001_lp_5min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150209.002_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150216.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,239.5,39.0,39.0,286.4,39.0,39.0,pass
+20150219.001_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150221.001_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150222.001_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150223.001_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150224.001_lp_5min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150226.001_lp_3min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150304.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20150304.001_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150311.001_lp_1min-cal.h5,dropped,screened_deleted,True,True,True,,5.0,15.0,240.6,13.0,13.0,275.7,13.0,13.0,pass
+20150311.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150312.001_lp_3min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150312.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150312.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,155.0,239.5,155.0,155.0,286.4,155.0,155.0,pass
+20150313.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150314.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150315.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150315.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150323.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150323.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150324.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150325.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150326.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150326.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150327.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150328.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150414.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150415.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150416.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150417.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150417.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150418.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150419.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150420.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150421.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150422.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150423.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150424.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150425.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150430.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150506.002_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,239.5,1.0,1.0,286.4,1.0,1.0,pass
+20150507.002_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,239.5,3.0,3.0,286.4,3.0,3.0,pass
+20150509.002_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,15.0,239.5,15.0,15.0,286.4,15.0,15.0,pass
+20150509.005_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,7.0,239.5,7.0,7.0,286.4,7.0,7.0,pass
+20150509.008_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,239.5,3.0,3.0,286.4,3.0,3.0,pass
+20150509.010_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,4.0,239.5,4.0,4.0,286.4,4.0,4.0,pass
+20150510.002_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,7.0,239.5,7.0,7.0,286.4,7.0,7.0,pass
+20150510.005_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,239.5,1.0,1.0,286.4,1.0,1.0,pass
+20150510.008_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,239.5,3.0,3.0,286.4,3.0,3.0,pass
+20150511.001_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,239.5,2.0,2.0,286.4,3.0,3.0,pass
+20150512.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150513.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150514.002_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,239.5,1.0,1.0,286.4,1.0,1.0,pass
+20150514.004_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,239.5,5.0,4.0,286.4,5.0,5.0,pass
+20150514.008_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,239.5,5.0,5.0,286.4,5.0,5.0,pass
+20150515.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150516.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150518.001_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,51.0,239.5,50.0,50.0,286.4,51.0,51.0,pass
+20150519.001_lp_5min.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,239.5,5.0,5.0,286.4,5.0,5.0,pass
+20150519.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150522.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150525.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150526.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150602.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150603.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150608.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150609.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150610.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150611.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150612.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150623.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,7.0,239.5,7.0,7.0,286.4,7.0,7.0,pass
+20150624.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,8.0,239.5,8.0,8.0,286.4,8.0,8.0,pass
+20150627.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,4.0,239.5,4.0,4.0,286.4,4.0,4.0,pass
+20150704.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150705.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150706.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150802.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150802.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,118.0,239.5,118.0,118.0,286.4,118.0,118.0,pass
+20150803.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150803.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,259.0,239.5,259.0,257.0,286.4,259.0,259.0,pass
+20150805.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150807.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150807.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,148.0,239.5,148.0,148.0,286.4,148.0,148.0,pass
+20150808.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150809.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,22.0,239.5,22.0,22.0,286.4,22.0,22.0,pass
+20150809.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,705.0,239.5,705.0,700.0,286.4,705.0,702.0,pass
+20150812.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,239.5,12.0,12.0,286.4,12.0,12.0,pass
+20150812.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150812.004_lp_1min.h5,dropped,screened_deleted,True,True,True,,5.0,277.0,240.6,267.0,267.0,275.7,272.0,272.0,pass
+20150812.005_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150812.006_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150813.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150813.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150813.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,386.0,239.5,386.0,385.0,286.4,385.0,384.0,pass
+20150815.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,788.0,239.5,788.0,773.0,286.4,788.0,765.0,pass
+20150818.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,817.0,239.5,814.0,683.0,274.7,815.0,673.0,pass
+20150821.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,335.0,239.5,335.0,324.0,286.4,332.0,325.0,pass
+20150823.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,289.0,239.5,289.0,285.0,286.4,289.0,286.0,pass
+20150824.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,807.0,239.5,804.0,796.0,286.4,807.0,801.0,pass
+20150827.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,791.0,239.5,787.0,778.0,286.4,789.0,773.0,pass
+20150830.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,239.5,18.0,18.0,286.4,18.0,18.0,pass
+20150830.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150830.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,70.0,239.5,70.0,70.0,286.4,70.0,70.0,pass
+20150831.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150831.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1713.0,239.5,1700.0,1663.0,286.4,1712.0,1676.0,pass
+20150907.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150910.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150911.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150911.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,155.0,239.5,155.0,145.0,286.4,155.0,148.0,pass
+20150912.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150912.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,83.0,239.5,83.0,83.0,286.4,83.0,83.0,pass
+20150913.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,239.5,18.0,18.0,286.4,18.0,18.0,pass
+20150913.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150913.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,91.0,239.5,91.0,91.0,286.4,91.0,91.0,pass
+20150914.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,24.0,239.5,24.0,19.0,286.4,24.0,24.0,pass
+20150914.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150914.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,149.0,239.5,149.0,147.0,286.4,149.0,146.0,pass
+20150915.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150915.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,84.0,239.5,84.0,84.0,286.4,84.0,84.0,pass
+20150916.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,30.0,239.5,30.0,20.0,286.4,29.0,23.0,pass
+20150916.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150916.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,82.0,239.5,82.0,82.0,286.4,82.0,82.0,pass
+20150917.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,24.0,239.5,24.0,17.0,286.4,24.0,21.0,pass
+20150917.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150917.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,146.0,239.5,146.0,146.0,286.4,146.0,146.0,pass
+20150918.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150918.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150922.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1432.0,239.5,1423.0,1344.0,286.4,1431.0,1364.0,pass
+20150927.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150927.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20150927.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,464.0,239.5,458.0,397.0,286.4,459.0,418.0,pass
+20151009.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,51.0,240.6,48.0,30.0,264.1,49.0,26.0,pass
+20151009.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,42.0,239.5,42.0,41.0,286.4,42.0,40.0,pass
+20151009.009_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,239.5,5.0,5.0,286.4,5.0,5.0,pass
+20151011.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,17.0,239.5,17.0,8.0,286.4,17.0,10.0,pass
+20151011.004_lp_3min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,164.0,240.6,157.0,120.0,275.7,157.0,119.0,pass
+20151011.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,11.0,239.5,10.0,3.0,286.4,10.0,2.0,pass
+20151011.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,15.0,239.5,15.0,15.0,286.4,15.0,12.0,pass
+20151011.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,87.0,239.5,87.0,81.0,286.4,87.0,83.0,pass
+20151018.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,92.0,240.6,85.0,85.0,275.7,88.0,88.0,pass
+20151021.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,25.0,240.6,22.0,21.0,275.7,21.0,21.0,pass
+20151023.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,23.0,240.6,20.0,20.0,275.7,21.0,21.0,pass
+20151024.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,92.0,240.6,86.0,67.0,275.7,88.0,77.0,pass
+20151026.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,81.0,240.6,77.0,35.0,275.7,78.0,39.0,pass
+20151028.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,81.0,240.6,77.0,17.0,275.7,75.0,17.0,pass
+20151028.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,0.0,264.0,9.0,0.0,pass
+20151029.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,17.0,240.6,17.0,17.0,264.0,17.0,17.0,pass
+20151029.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,13.0,240.6,13.0,12.0,264.0,13.0,12.0,pass
+20151029.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,19.0,240.6,19.0,14.0,264.0,19.0,11.0,pass
+20151030.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,29.0,240.6,29.0,29.0,264.0,29.0,28.0,pass
+20151030.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,17.0,15.0,264.0,18.0,18.0,pass
+20151030.003_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,81.0,240.6,78.0,75.0,275.7,77.0,73.0,pass
+20151031.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,81.0,240.6,72.0,48.0,275.7,75.0,48.0,pass
+20151101.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,81.0,240.6,77.0,77.0,275.7,78.0,78.0,pass
+20151101.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151102.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151103.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151103.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151104.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,35.0,240.6,27.0,26.0,275.7,29.0,28.0,pass
+20151104.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151104.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151105.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,35.0,240.6,34.0,33.0,275.7,34.0,34.0,pass
+20151105.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151105.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151105.005_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151106.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151106.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,50.0,35.0,240.6,32.0,31.0,275.7,33.0,32.0,pass
+20151106.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151106.005_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151107.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151107.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151108.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,50.0,35.0,240.6,34.0,34.0,275.7,34.0,34.0,pass
+20151108.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151108.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151109.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,50.0,35.0,240.6,33.0,31.0,275.7,35.0,34.0,pass
+20151109.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151109.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151110.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151110.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151111.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151112.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151112.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151112.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151112.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151112.006_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151113.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151113.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,1.0,240.6,1.0,1.0,275.7,1.0,1.0,pass
+20151113.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151114.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151115.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151116.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,82.0,240.6,81.0,76.0,275.7,82.0,79.0,pass
+20151116.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151117.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151118.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,35.0,240.6,34.0,32.0,275.7,35.0,32.0,pass
+20151118.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151118.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151119.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151119.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,82.0,240.6,81.0,81.0,275.7,81.0,78.0,pass
+20151119.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151120.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151120.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151121.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151121.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151121.004_lp_5min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151122.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151122.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,82.0,240.6,75.0,36.0,275.7,78.0,41.0,pass
+20151122.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151123.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,82.0,240.6,77.0,48.0,275.7,76.0,56.0,pass
+20151123.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151124.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151124.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151124.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151124.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,82.0,240.6,74.0,34.0,275.7,77.0,41.0,pass
+20151124.005_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151125.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,25.0,82.0,240.6,79.0,7.0,275.7,80.0,1.0,pass
+20151125.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151125.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151125.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151126.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151126.003_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151126.004_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151127.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151127.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151128.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151129.001_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151129.002_lp_5min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151201.001_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151201.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,36.0,240.6,34.0,8.0,264.0,35.0,9.0,pass
+20151201.003_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151202.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,17.0,17.0,264.0,17.0,17.0,pass
+20151202.002_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151202.003_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,36.0,240.6,33.0,23.0,264.0,35.0,28.0,pass
+20151202.004_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151203.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,11.0,264.0,11.0,11.0,pass
+20151203.002_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151203.003_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,4.0,264.0,11.0,4.0,pass
+20151203.004_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,14.0,240.6,13.0,10.0,264.0,13.0,10.0,pass
+20151203.005_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151203.006_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,31.0,240.6,28.0,3.0,264.0,28.0,3.0,pass
+20151203.007_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,240.6,4.0,4.0,264.0,4.0,4.0,pass
+20151204.001_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151204.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,36.0,240.6,35.0,8.0,264.0,33.0,12.0,pass
+20151204.003_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151205.001_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151205.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,36.0,240.6,35.0,8.0,264.0,32.0,4.0,pass
+20151205.003_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151206.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,11.0,264.0,11.0,11.0,pass
+20151206.002_lp_3min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151206.003_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,10.0,264.0,11.0,10.0,pass
+20151206.004_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151207.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,10.0,9.0,264.0,11.0,10.0,pass
+20151207.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151207.004_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,10.0,264.0,11.0,10.0,pass
+20151207.005_lp_5min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151208.002_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151209.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151209.003_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151210.001_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151214.001_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151214.003_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151214.005_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151215.003_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151215.005_lp_1min.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151215.006_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,42.0,240.6,41.0,41.0,264.0,42.0,42.0,pass
+20151216.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,24.0,240.6,24.0,24.0,264.0,24.0,24.0,pass
+20151216.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,16.0,240.6,14.0,14.0,264.0,15.0,15.0,pass
+20151216.004_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151217.001_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151218.001_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151219.001_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,66.0,240.6,66.0,54.0,264.0,66.0,52.0,pass
+20151219.002_lp_5min-cal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,240.6,4.0,0.0,264.0,4.0,0.0,pass
+20151219.003_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151220.001_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151221.001_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151222.004_lp_1min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20151223.001_lp_5min-cal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20160105.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,20.0,240.6,20.0,5.0,264.1,18.0,2.0,pass
+20160106.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,23.0,240.6,23.0,23.0,275.7,23.0,23.0,pass
+20160113.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,36.0,240.6,35.0,27.0,264.0,36.0,31.0,pass
+20160115.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,60.0,240.6,60.0,60.0,264.0,60.0,60.0,pass
+20160203.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,153.0,240.6,147.0,11.0,264.1,144.0,20.0,pass
+20160204.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160207.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,240.6,5.0,5.0,264.0,5.0,5.0,pass
+20160207.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160209.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,240.6,3.0,3.0,264.0,3.0,3.0,pass
+20160210.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,240.6,3.0,3.0,264.0,3.0,3.0,pass
+20160303.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160307.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,24.0,240.6,24.0,24.0,264.0,24.0,24.0,pass
+20160308.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,22.0,240.6,22.0,5.0,264.1,21.0,6.0,pass
+20160309.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,6.0,240.6,6.0,6.0,264.0,6.0,6.0,pass
+20160309.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160312.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,6.0,240.6,6.0,6.0,264.0,6.0,6.0,pass
+20160314.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160314.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160315.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160315.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160315.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,0.0,pass
+20160315.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160315.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160315.010_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,11.0,15.0,240.6,14.0,14.0,264.1,15.0,15.0,pass
+20160315.011_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160315.013_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160315.015_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160315.017_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160315.019_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160316.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160316.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,11.0,56.0,240.6,56.0,56.0,264.1,56.0,56.0,pass
+20160316.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160316.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160316.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,7.0,7.0,275.7,7.0,7.0,pass
+20160316.009_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,False,R2: Ti all-NaN at 240 km,4.0,1.0,240.6,0.0,0.0,264.0,1.0,1.0,R2
+20160316.011_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160316.013_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160316.014_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,11.0,36.0,240.6,36.0,36.0,264.1,36.0,36.0,pass
+20160316.015_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160316.017_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160316.019_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160317.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160317.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160317.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,5.0,5.0,275.7,8.0,8.0,pass
+20160317.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160317.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160317.010_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,11.0,55.0,240.6,55.0,55.0,264.1,55.0,55.0,pass
+20160317.011_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160317.012_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,11.0,43.0,240.6,43.0,43.0,264.1,43.0,43.0,pass
+20160317.013_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160317.016_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160318.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160318.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160319.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160320.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160320.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160321.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,8.0,8.0,275.7,8.0,8.0,pass
+20160321.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,8.0,240.6,7.0,7.0,275.7,7.0,7.0,pass
+20160405.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,0.0,264.0,2.0,0.0,pass
+20160405.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,9.0,0.0,264.0,8.0,2.0,pass
+20160405.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,11.0,240.6,11.0,4.0,264.0,11.0,5.0,pass
+20160405.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160405.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160405.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,18.0,264.0,18.0,18.0,pass
+20160406.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,240.6,3.0,3.0,264.0,3.0,3.0,pass
+20160406.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160407.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160407.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,25.0,240.6,23.0,20.0,264.0,25.0,22.0,pass
+20160407.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160407.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160407.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160407.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160407.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160407.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,18.0,264.0,18.0,18.0,pass
+20160407.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,1.0,pass
+20160408.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,8.0,7.0,264.0,9.0,8.0,pass
+20160408.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,7.0,264.0,10.0,9.0,pass
+20160408.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,0.0,264.0,2.0,0.0,pass
+20160408.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160408.011_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.012_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,2.0,264.0,16.0,4.0,pass
+20160408.013_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160408.014_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,6.0,240.6,6.0,5.0,264.0,6.0,6.0,pass
+20160409.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160409.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160409.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160409.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,9.0,9.0,264.0,9.0,9.0,pass
+20160409.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160409.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,8.0,264.0,10.0,10.0,pass
+20160409.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160409.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,1.0,0.0,264.0,2.0,1.0,pass
+20160409.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160409.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160409.011_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160409.012_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,14.0,264.0,18.0,18.0,pass
+20160409.013_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160410.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160410.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,2.0,pass
+20160410.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160410.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,9.0,9.0,264.0,9.0,9.0,pass
+20160410.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160410.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,9.0,264.0,10.0,10.0,pass
+20160410.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160410.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,1.0,pass
+20160410.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160410.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160410.011_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160410.012_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,12.0,264.0,18.0,18.0,pass
+20160410.013_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160411.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160411.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160411.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160411.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,9.0,9.0,264.0,9.0,9.0,pass
+20160411.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160411.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,10.0,264.0,10.0,10.0,pass
+20160411.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160411.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160411.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160411.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160411.011_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160411.012_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,16.0,264.0,18.0,18.0,pass
+20160411.013_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160412.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160412.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,False,R2: Ti all-NaN at 240+275 km,4.0,8.0,240.6,0.0,0.0,264.0,0.0,0.0,R2
+20160412.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160412.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,10.0,264.0,10.0,9.0,pass
+20160412.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160412.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,2.0,pass
+20160412.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160412.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160412.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160412.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,18.0,264.0,17.0,17.0,pass
+20160412.011_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160413.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160413.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,1.0,pass
+20160413.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160413.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,9.0,9.0,264.0,9.0,9.0,pass
+20160413.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160413.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,10.0,264.0,10.0,10.0,pass
+20160413.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160413.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,1.0,pass
+20160413.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160413.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160413.011_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160413.012_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,15.0,14.0,264.0,18.0,18.0,pass
+20160413.013_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160414.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160414.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,1.0,pass
+20160414.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160414.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,9.0,9.0,264.0,9.0,9.0,pass
+20160414.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160414.005b_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20160414.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,10.0,264.0,10.0,10.0,pass
+20160414.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160414.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,1.0,pass
+20160414.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160414.011_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,16.0,240.6,16.0,16.0,264.0,16.0,15.0,pass
+20160414.012_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160415.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160415.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,1.0,pass
+20160415.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,6.0,240.6,6.0,1.0,264.0,6.0,3.0,pass
+20160415.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160415.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,10.0,240.6,10.0,4.0,264.0,10.0,4.0,pass
+20160415.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160415.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,1.0,0.0,pass
+20160415.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160415.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,False,R2: Ti all-NaN at 275 km,4.0,1.0,240.6,1.0,1.0,264.0,0.0,0.0,R2
+20160415.011_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160415.012_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,3.0,264.0,18.0,5.0,pass
+20160415.013_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160422.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160507.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160507.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20160510.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160510.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,19.0,264.0,20.0,20.0,pass
+20160510.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160511.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160511.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,20.0,264.0,20.0,20.0,pass
+20160511.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160511.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160511.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,1.0,264.0,2.0,2.0,pass
+20160511.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,19.0,19.0,264.0,19.0,19.0,pass
+20160512.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160512.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,20.0,264.0,20.0,20.0,pass
+20160512.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160513.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160513.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,19.0,19.0,264.0,20.0,20.0,pass
+20160513.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160515.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160515.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,19.0,19.0,264.0,20.0,20.0,pass
+20160515.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160516.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160516.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,20.0,264.0,20.0,20.0,pass
+20160516.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160516.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,40.0,264.0,40.0,40.0,pass
+20160517.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160518.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160519.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160520.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160606.006_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,54.0,240.6,52.0,52.0,264.1,52.0,51.0,pass
+20160609.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,240.6,5.0,5.0,264.0,5.0,5.0,pass
+20160609.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,20.0,264.0,20.0,20.0,pass
+20160609.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160611.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,15.0,240.6,15.0,15.0,264.0,15.0,15.0,pass
+20160612.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20160616.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,50.0,240.6,50.0,50.0,264.0,50.0,50.0,pass
+20160616.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160616.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,16.0,240.6,16.0,16.0,264.0,16.0,16.0,pass
+20160617.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160617.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,13.0,240.6,13.0,13.0,264.0,13.0,13.0,pass
+20160617.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,240.6,5.0,5.0,264.0,5.0,5.0,pass
+20160618.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160619.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,27.0,240.6,26.0,26.0,264.0,27.0,26.0,pass
+20160620.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,85.0,240.6,85.0,85.0,264.0,85.0,85.0,pass
+20160620.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160621.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160621.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,23.0,240.6,23.0,22.0,264.0,23.0,23.0,pass
+20160621.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160622.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160622.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,35.0,240.6,35.0,35.0,264.0,35.0,35.0,pass
+20160622.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160623.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,25.0,240.6,25.0,25.0,264.0,25.0,25.0,pass
+20160623.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,240.6,3.0,2.0,264.0,3.0,2.0,pass
+20160623.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160623.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,4.0,240.6,4.0,4.0,264.0,4.0,4.0,pass
+20160623.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160623.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,7.0,240.6,7.0,7.0,264.0,7.0,7.0,pass
+20160624.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160624.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160624.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160624.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,26.0,240.6,26.0,26.0,264.0,26.0,26.0,pass
+20160625.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160626.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160626.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160627.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160628.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160629.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160630.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160630.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,48.0,240.6,48.0,48.0,264.0,48.0,48.0,pass
+20160630.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,6.0,240.6,6.0,6.0,264.0,6.0,6.0,pass
+20160701.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,48.0,240.6,48.0,48.0,264.0,48.0,48.0,pass
+20160701.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160702.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160703.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160703.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,64.0,240.6,63.0,61.0,264.1,64.0,62.0,pass
+20160704.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160705.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160706.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160707.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160708.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160709.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160709.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,19.0,19.0,264.0,20.0,20.0,pass
+20160709.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,46.0,240.6,46.0,46.0,264.0,46.0,46.0,pass
+20160710.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160711.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160712.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160712.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,29.0,240.6,29.0,28.0,264.0,29.0,29.0,pass
+20160712.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,27.0,240.6,27.0,26.0,264.0,26.0,26.0,pass
+20160713.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160714.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,False,R2: Ti all-NaN at 240+275 km,4.0,5.0,240.6,0.0,0.0,264.0,0.0,0.0,R2
+20160714.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,4.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160714.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,64.0,240.6,57.0,16.0,264.0,57.0,18.0,pass
+20160714.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160714.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,122.0,240.6,109.0,40.0,264.0,111.0,36.0,pass
+20160715.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160715.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,37.0,240.6,37.0,37.0,264.0,37.0,37.0,pass
+20160716.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,34.0,240.6,34.0,33.0,264.0,33.0,33.0,pass
+20160716.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160717.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160717.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,45.0,240.6,45.0,43.0,264.0,44.0,42.0,pass
+20160717.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,170.0,240.6,170.0,170.0,264.0,170.0,170.0,pass
+20160718.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160718.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,45.0,240.6,45.0,45.0,264.0,45.0,45.0,pass
+20160719.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,212.0,240.6,212.0,212.0,264.1,212.0,212.0,pass
+20160719.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160720.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160721.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160722.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160722.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,203.0,240.6,203.0,202.0,264.0,203.0,203.0,pass
+20160723.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160723.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,26.0,240.6,25.0,24.0,264.0,26.0,25.0,pass
+20160723.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,62.0,240.6,62.0,62.0,264.0,62.0,62.0,pass
+20160726.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,149.0,240.6,148.0,148.0,264.0,149.0,149.0,pass
+20160802.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,24.0,240.6,24.0,24.0,264.0,24.0,24.0,pass
+20160802.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160803.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,240.6,3.0,3.0,264.0,3.0,3.0,pass
+20160803.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,128.0,240.6,128.0,128.0,264.0,128.0,128.0,pass
+20160804.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,15.0,240.6,15.0,15.0,264.0,15.0,15.0,pass
+20160804.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160809.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,2.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160809.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160811.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,2.0,3.0,240.6,3.0,3.0,264.1,3.0,3.0,pass
+20160811.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,3.0,240.6,3.0,3.0,264.1,3.0,3.0,pass
+20160811.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,111.0,240.6,110.0,99.0,264.0,111.0,106.0,pass
+20160811.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160811.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,104.0,240.6,104.0,104.0,264.0,104.0,104.0,pass
+20160812.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160812.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,23.0,240.6,23.0,21.0,264.0,23.0,23.0,pass
+20160816.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160816.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,4.0,240.6,4.0,4.0,264.0,4.0,4.0,pass
+20160817.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,11.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160820.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,1.0,264.0,1.0,1.0,pass
+20160820.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160820.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,17.0,240.6,17.0,12.0,264.0,17.0,14.0,pass
+20160821.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,32.0,240.6,32.0,32.0,264.0,32.0,32.0,pass
+20160821.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160822.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,116.0,240.6,116.0,91.0,264.0,115.0,104.0,pass
+20160822.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160822.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,99.0,240.6,98.0,92.0,264.0,99.0,92.0,pass
+20160823.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160823.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,7.0,240.6,7.0,7.0,264.0,7.0,6.0,pass
+20160824.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160825.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160826.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,134.0,240.6,134.0,131.0,264.0,134.0,131.0,pass
+20160826.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160827.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160828.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160829.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160829.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,99.0,240.6,99.0,94.0,264.0,99.0,96.0,pass
+20160829.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,4.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160829.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160829.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,16.0,240.6,16.0,16.0,264.0,16.0,16.0,pass
+20160830.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160830.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,11.0,240.6,11.0,11.0,264.0,11.0,11.0,pass
+20160830.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,3.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160830.009_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,5.0,240.6,5.0,5.0,264.0,5.0,4.0,pass
+20160830.010_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160831.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160831.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,4.0,240.6,1.0,0.0,264.0,1.0,1.0,pass
+20160901.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160901.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,82.0,240.6,79.0,78.0,264.0,82.0,81.0,pass
+20160901.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,1.0,240.6,1.0,0.0,264.0,1.0,0.0,pass
+20160901.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,48.0,240.6,48.0,48.0,264.0,48.0,48.0,pass
+20160902.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,21.0,240.6,21.0,21.0,264.0,21.0,21.0,pass
+20160902.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,59.0,240.6,58.0,51.0,264.0,59.0,56.0,pass
+20160902.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160903.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,30.0,240.6,29.0,28.0,264.0,30.0,29.0,pass
+20160906.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,12.0,264.0,12.0,12.0,pass
+20160914.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,18.0,240.6,15.0,14.0,264.1,15.0,14.0,pass
+20160914.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,25.0,240.6,23.0,17.0,264.0,25.0,19.0,pass
+20160914.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160914.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,36.0,264.0,40.0,38.0,pass
+20160914.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160915.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160915.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,27.0,264.0,27.0,25.0,pass
+20160915.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160915.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,33.0,240.6,33.0,30.0,264.0,33.0,30.0,pass
+20160916.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160916.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,27.0,264.0,28.0,28.0,pass
+20160916.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160916.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,21.0,264.0,40.0,27.0,pass
+20160916.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160917.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160917.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,28.0,264.0,28.0,28.0,pass
+20160917.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160917.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,21.0,264.0,40.0,27.0,pass
+20160917.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160918.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160918.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,27.0,13.0,264.0,28.0,17.0,pass
+20160918.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,11.0,264.1,18.0,15.0,pass
+20160918.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,29.0,264.0,40.0,31.0,pass
+20160918.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160919.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160919.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,24.0,264.0,28.0,27.0,pass
+20160919.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,18.0,17.0,264.1,18.0,18.0,pass
+20160919.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,38.0,264.0,40.0,38.0,pass
+20160919.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160920.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160920.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,29.0,240.6,29.0,26.0,264.0,27.0,24.0,pass
+20160920.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,15.0,240.6,15.0,15.0,264.1,15.0,15.0,pass
+20160920.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,38.0,38.0,264.0,40.0,38.0,pass
+20160920.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160921.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160921.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,9.0,264.0,27.0,14.0,pass
+20160921.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160921.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,34.0,264.0,40.0,35.0,pass
+20160921.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160921.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,36.0,240.6,36.0,36.0,264.0,36.0,36.0,pass
+20160922.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,52.0,240.6,52.0,52.0,264.0,52.0,52.0,pass
+20160922.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160922.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,25.0,264.0,28.0,26.0,pass
+20160922.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,18.0,18.0,264.1,19.0,19.0,pass
+20160922.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,28.0,264.0,40.0,31.0,pass
+20160922.006_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160923.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160923.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,28.0,264.0,28.0,28.0,pass
+20160923.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160923.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,39.0,27.0,264.0,40.0,35.0,pass
+20160923.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20160924.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160924.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,18.0,18.0,264.0,18.0,18.0,pass
+20160924.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,133.0,240.6,133.0,133.0,264.0,133.0,133.0,pass
+20160925.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,15.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160925.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,19.0,240.6,19.0,17.0,264.0,19.0,17.0,pass
+20160926.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,13.0,12.0,264.1,14.0,14.0,pass
+20160926.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,13.0,264.0,18.0,13.0,pass
+20160927.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160927.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,19.0,264.0,20.0,20.0,pass
+20160928.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,14.0,240.6,14.0,14.0,264.1,14.0,14.0,pass
+20160928.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,28.0,240.6,28.0,19.0,264.0,28.0,19.0,pass
+20160928.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,19.0,240.6,19.0,19.0,264.1,19.0,19.0,pass
+20160928.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,40.0,240.6,40.0,28.0,264.0,39.0,23.0,pass
+20160928.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161005.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20161010.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161010.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,8.0,264.0,12.0,7.0,pass
+20161011.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161011.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,20.0,264.0,20.0,20.0,pass
+20161011.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161011.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161012.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161012.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,19.0,0.0,264.0,20.0,1.0,pass
+20161012.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161012.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161013.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161013.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,16.0,240.6,16.0,16.0,264.0,16.0,16.0,pass
+20161014.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161014.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161014.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161015.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161015.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161015.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161015.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,168.0,240.6,167.0,158.0,264.0,167.0,156.0,pass
+20161016.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161016.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,13.0,240.6,13.0,13.0,264.0,13.0,13.0,pass
+20161017.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161017.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,20.0,264.0,20.0,20.0,pass
+20161017.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161017.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161018.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161018.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,18.0,240.6,17.0,16.0,264.0,18.0,15.0,pass
+20161018.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161018.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161018.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,253.0,240.6,252.0,199.0,264.0,253.0,212.0,pass
+20161019.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161019.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,15.0,240.6,15.0,12.0,264.0,15.0,8.0,pass
+20161020.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161020.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,2.0,264.0,18.0,3.0,pass
+20161020.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161020.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161020.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,89.0,240.6,88.0,20.0,264.0,85.0,22.0,pass
+20161020.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20161021.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161021.003_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,19.0,4.0,264.0,19.0,4.0,pass
+20161021.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161021.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161022.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161022.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,6.0,264.0,19.0,7.0,pass
+20161022.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161022.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161022.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,2.0,240.6,2.0,2.0,264.0,2.0,2.0,pass
+20161023.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,19.0,240.6,19.0,18.0,264.0,19.0,18.0,pass
+20161023.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161023.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161024.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161024.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,20.0,240.6,20.0,20.0,264.0,20.0,20.0,pass
+20161024.003_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161024.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161025.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161025.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,82.0,240.6,76.0,67.0,264.1,79.0,35.0,pass
+20161025.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161025.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161025.008_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,7.0,240.6,7.0,7.0,264.0,7.0,7.0,pass
+20161026.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,70.0,240.6,68.0,60.0,264.1,67.0,46.0,pass
+20161026.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161026.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161026.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161027.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161027.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161027.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161028.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,64.0,240.6,62.0,41.0,264.1,63.0,36.0,pass
+20161028.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161028.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,82.0,240.6,76.0,56.0,264.1,76.0,39.0,pass
+20161028.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161028.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161028.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,6.0,240.6,5.0,5.0,264.0,6.0,6.0,pass
+20161029.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,60.0,240.6,55.0,52.0,264.1,60.0,47.0,pass
+20161029.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161029.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,82.0,240.6,81.0,71.0,264.1,79.0,55.0,pass
+20161029.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161029.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161030.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161030.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,82.0,240.6,80.0,40.0,264.1,77.0,20.0,pass
+20161030.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161030.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161031.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,54.0,240.6,52.0,6.0,264.1,52.0,10.0,pass
+20161031.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161031.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,82.0,240.6,80.0,35.0,264.1,80.0,18.0,pass
+20161031.004_lp_1min-fitcal.h5,dropped,failed,,,,,,,,,,,,,not_screened
+20161031.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161031.006_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,357.0,240.6,348.0,71.0,264.1,345.0,49.0,pass
+20161101.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161101.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161103.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161103.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161103.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20161104.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161104.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161105.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161106.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,29.0,240.6,29.0,26.0,264.0,29.0,23.0,pass
+20161106.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161106.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161107.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161107.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161107.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,146.0,240.6,142.0,82.0,264.0,140.0,82.0,pass
+20161108.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161108.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,11.0,4.0,240.6,4.0,3.0,264.1,4.0,3.0,pass
+20161108.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161109.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161109.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,11.0,4.0,240.6,4.0,4.0,264.1,4.0,4.0,pass
+20161109.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161110.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161112.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161112.006_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161114.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161114.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161115.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161115.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161115.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161115.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,11.0,264.0,12.0,11.0,pass
+20161115.006_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,29.0,240.6,29.0,29.0,264.1,29.0,29.0,pass
+20161116.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,54.0,31.0,240.6,31.0,31.0,264.1,31.0,30.0,pass
+20161116.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,90.0,240.6,87.0,38.0,264.0,87.0,30.0,pass
+20161116.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,29.0,240.6,29.0,29.0,264.1,29.0,29.0,pass
+20161117.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161117.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161117.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,0.0,264.0,12.0,0.0,pass
+20161117.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,29.0,240.6,29.0,1.0,264.1,28.0,1.0,pass
+20161117.006_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,65.0,240.6,57.0,7.0,264.0,58.0,4.0,pass
+20161118.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,120.0,240.6,113.0,49.0,264.0,117.0,49.0,pass
+20161118.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161118.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161118.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,11.0,0.0,264.0,12.0,0.0,pass
+20161118.006_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,29.0,240.6,29.0,0.0,264.1,26.0,2.0,pass
+20161118.007_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,238.0,240.6,220.0,120.0,264.0,230.0,116.0,pass
+20161120.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161120.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161120.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,1.0,264.0,10.0,1.0,pass
+20161121.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,23.0,543.0,240.6,516.0,116.0,264.1,517.0,96.0,pass
+20161125.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161126.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161126.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,8.0,264.0,12.0,6.0,pass
+20161126.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161127.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161127.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161128.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161128.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,12.0,240.6,12.0,0.0,264.0,11.0,0.0,pass
+20161128.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161128.004_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,14.0,240.6,14.0,8.0,264.0,14.0,4.0,pass
+20161128.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,54.0,3324.0,240.6,3168.0,1465.0,264.1,3180.0,1376.0,pass
+20161203.001_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,35.0,240.6,35.0,35.0,275.7,35.0,35.0,pass
+20161203.002_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,35.0,240.6,35.0,35.0,275.7,35.0,35.0,pass
+20161204.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,457.0,240.6,411.0,15.0,264.0,417.0,7.0,pass
+20161204.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161204.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,56.0,0.0,264.0,53.0,0.0,pass
+20161204.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,23.0,6.0,264.1,23.0,6.0,pass
+20161205.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161205.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,52.0,0.0,264.0,56.0,1.0,pass
+20161205.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,23.0,0.0,264.1,22.0,1.0,pass
+20161205.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,217.0,240.6,193.0,1.0,264.0,194.0,1.0,pass
+20161206.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,122.0,240.6,113.0,5.0,264.0,114.0,3.0,pass
+20161206.007_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,7.0,240.6,6.0,0.0,264.0,6.0,0.0,pass
+20161206.009_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,168.0,240.6,153.0,2.0,264.0,152.0,1.0,pass
+20161206.010_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161206.012_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161207.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161207.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,53.0,264.0,57.0,36.0,pass
+20161208.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,54.0,754.0,240.6,260.0,93.0,264.1,263.0,56.0,pass
+20161209.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161209.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,44.0,264.0,57.0,17.0,pass
+20161209.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161209.006_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,281.0,240.6,272.0,23.0,264.0,268.0,18.0,pass
+20161210.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161210.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,56.0,12.0,264.0,55.0,4.0,pass
+20161210.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161210.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,285.0,240.6,275.0,28.0,264.0,270.0,11.0,pass
+20161210.005_lp_5min-fitcal.h5,dropped,screened_deleted,True,True,True,,6.0,71.0,240.6,71.0,71.0,275.7,71.0,71.0,pass
+20161211.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,437.0,240.6,425.0,117.0,264.0,426.0,105.0,pass
+20161211.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161211.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,55.0,3.0,264.0,56.0,3.0,pass
+20161211.005_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161212.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161212.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,52.0,0.0,264.0,56.0,2.0,pass
+20161212.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,23.0,9.0,264.1,21.0,5.0,pass
+20161213.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161213.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,6.0,264.0,57.0,1.0,pass
+20161213.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161214.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,209.0,240.6,207.0,18.0,275.7,206.0,12.0,pass
+20161214.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,38.0,240.6,38.0,3.0,264.0,36.0,0.0,pass
+20161214.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161215.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161215.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,51.0,1.0,264.0,55.0,0.0,pass
+20161215.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,23.0,1.0,264.1,23.0,0.0,pass
+20161216.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161216.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,54.0,1.0,264.0,56.0,0.0,pass
+20161216.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,21.0,0.0,264.1,24.0,0.0,pass
+20161217.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,225.0,240.6,222.0,21.0,275.7,223.0,16.0,pass
+20161217.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,21.0,1.0,264.1,24.0,0.0,pass
+20161218.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161218.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,5.0,264.0,53.0,3.0,pass
+20161218.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,23.0,pass
+20161219.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161219.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,15.0,264.0,56.0,9.0,pass
+20161219.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161221.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161221.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,41.0,264.0,56.0,10.0,pass
+20161222.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161222.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,8.0,264.0,55.0,2.0,pass
+20161222.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,23.0,pass
+20161223.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,17.0,pass
+20161224.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,9.0,240.6,3.0,0.0,264.0,3.0,0.0,pass
+20161224.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,63.0,240.6,50.0,11.0,264.0,51.0,3.0,pass
+20161224.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,23.0,23.0,264.1,24.0,10.0,pass
+20161224.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,397.0,240.6,387.0,5.0,264.0,382.0,7.0,pass
+20161225.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161225.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,57.0,13.0,264.0,55.0,4.0,pass
+20161225.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,14.0,pass
+20161225.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,980.0,240.6,959.0,409.0,264.0,959.0,370.0,pass
+20161226.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,21.0,pass
+20161227.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,False,False,R1: no up-B beam,1.0,,,,,,,,R1
+20161227.002_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,57.0,240.6,56.0,5.0,264.0,57.0,2.0,pass
+20161227.003_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,1.0,24.0,240.6,24.0,24.0,264.1,24.0,24.0,pass
+20161227.004_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,343.0,240.6,330.0,7.0,264.0,329.0,2.0,pass
+20161228.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,308.0,240.6,299.0,81.0,264.0,301.0,53.0,pass
+20161230.001_lp_1min-fitcal.h5,dropped,screened_deleted,True,True,True,,4.0,106.0,240.6,98.0,1.0,264.0,94.0,1.0,pass
