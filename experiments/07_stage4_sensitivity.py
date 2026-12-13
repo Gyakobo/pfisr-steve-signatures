@@ -18,6 +18,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+import matplotlib.ticker  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 import yaml  # noqa: E402
@@ -131,8 +132,9 @@ def figure(out):
     ax.set_xscale("log")
     ax.set_xticks([0.25, 0.5, 1, 2, 4])
     ax.set_xticklabels(["0.25", "0.5", "1", "2", "4"])
+    ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
     ax.set_xlabel("Post- / pre-midnight event rate (0-6 vs 18-24 MLT)")
-    ax.set_title("Sensitivity of the post- / pre-midnight rate ratio to each threshold, 2014-2015")
+    ax.set_title("Post- / pre-midnight rate ratio under each threshold change, 2014-2015")
     ax.legend(loc="lower right")
     fig.savefig(RES / "stage4_sensitivity.png", dpi=400, bbox_inches="tight")
     plt.close(fig)
