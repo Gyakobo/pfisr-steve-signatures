@@ -5,7 +5,9 @@ ti_max_K: 20000        # same cap the original plots applied, now applied before
 max_rel_err: 0.5       # drop fits with dTi/Ti > 0.5 (43-48% of original peaks exceeded this)
 baseline_window_h: 2.0 # centred rolling-median window
 baseline_min_samples: 5
-z_threshold: 3.5       # (Ti - baseline) / dTi; same number as the original, new meaning
+z_threshold: 3.5       # (Ti - baseline) / scale; same number as the original, new meaning
+scale: dti_plus_local  # version 2 (2026-12-13): dTi combined with local natural scatter; "dti" = version 1
+scatter_window_h: 2.0  # window for the local natural scatter
 merge_gap_min: 30      # samples above threshold closer than this form one event
 min_valid_samples: 30  # file rule R3 (decisions log, 2026-12-13)
 years: [2014, 2015]    # development years; 2016 needs --unlock-holdout

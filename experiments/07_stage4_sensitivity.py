@@ -36,6 +36,8 @@ VARIANTS = {  # setting: values tried besides the reference
     "min_valid_samples": [13, 60],
     "merge_gap_min": [15, 60],
     "ti_max_K": [10000, 50000],
+    "scale": ["dti"],                         # version 1 score, for comparison
+    "scatter_window_h": [1.0, 4.0],
 }
 POST, PRE = range(0, 6), range(18, 24)
 N_BOOT, SEED = 1000, 0
@@ -45,7 +47,8 @@ def configs(ref):
     out = {"reference": ref}
     for k, vals in VARIANTS.items():
         for v in vals:
-            out[f"{k}={v:g}"] = replace(ref, **{k: type(getattr(ref, k))(v)})
+            label = f"{k}={v:g}" if isinstance(v, (int, float)) else f"{k}={v}"
+            out[label] = replace(ref, **{k: type(getattr(ref, k))(v)})
     return out
 
 

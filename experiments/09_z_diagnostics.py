@@ -2,8 +2,9 @@
 
   python experiments/09_z_diagnostics.py
 
-Stage 4b found 3-7 times more excursions below the baseline (z <= -3.5) than
-above it, so the noise is not symmetric and dTi may not describe the scatter.
+Uses the score set in configs/stage3.yaml (version 1: z = r / dTi;
+version 2: dTi combined with local natural scatter). Stage 4b found 3-7 times
+more excursions below the baseline (z <= -3.5) than above it under version 1, so the noise is not symmetric and dTi may not describe the scatter.
 For every 2014-2015 file accepted by the stage 3 reference detector, this
 script computes z for every screened sample and writes:
 
@@ -31,7 +32,7 @@ from scipy.stats import norm  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from corrected_detection import Stage3Config, rolling_baseline, screen_samples  # noqa: E402
+from corrected_detection import Stage3Config, rolling_baseline, score, screen_samples  # noqa: E402
 from pfisr_io import read_beam_series  # noqa: E402
 
 RES = ROOT / "results"
@@ -66,7 +67,7 @@ def main():
             if len(d) < cfg.min_valid_samples:
                 continue
             d["baseline"] = rolling_baseline(d.t_mid, d.ti.to_numpy(float), cfg)
-            d["z"] = (d.ti - d.baseline) / d.dti
+            d["z"] = score(d.t_mid, d.ti - d.baseline, d.dti, cfg)
             d = d[np.isfinite(d.z)]
             tag = {"altitude_target_km": alt, "integration": integration(f), "file": f}
             zs.append(pd.DataFrame({"z": d.z.to_numpy(), **{k: v for k, v in tag.items() if k != "file"}}))
@@ -107,7 +108,7 @@ def figure(z, thr):
                          "axes.spines.right": False, "legend.frameon": False, "axes.titlelocation": "left"})
     # Methods:
     # 1. 2014-2015 PFISR files accepted by the stage 3 reference detector; screened samples at the gates nearest 240 and 275 km.
-    # 2. z = (Ti - centred 2 h rolling median) / dTi for every sample with a defined baseline.
+    # 2. z = (Ti - centred 2 h rolling median) / scale, with the scale set in configs/stage3.yaml, for every sample with a defined baseline.
     # 3. Histogram: share of samples per 0.25-wide bin of z, log scale; dashed curve: standard normal density.
     # 4. Dotted lines: the detection threshold, z = +/-3.5.
     alts = sorted(z.altitude_target_km.unique())
@@ -128,7 +129,7 @@ def figure(z, thr):
             ax.axvline(t, color="0.5", ls=":", lw=0.8)
         ax.set_yscale("log")
         ax.set_ylim(1e-6, 1)
-        ax.set_xlabel("z = (Ti - baseline) / dTi")
+        ax.set_xlabel("z (score of configs/stage3.yaml)")
         ax.set_title(f"target {alt} km")
     axes[0].set_ylabel("Density")
     axes[-1].legend(loc="upper right", fontsize=7)

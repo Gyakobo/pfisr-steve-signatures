@@ -82,3 +82,40 @@ def test_out_of_order_and_repeated_times():
     shuffled = pd.concat([df.iloc[100:], df.iloc[:100], df.iloc[[10]]], ignore_index=True)
     ev, ex, info = detect(shuffled, Stage3Config(), mlt=flat_mlt(shuffled))
     assert len(ev) == 1 and info["n_duplicate_times_dropped"] == 1 and info["n_valid"] == 200
+
+
+def _wandering(seed=0, n=400, dti=20.0, natural=150.0):
+    rng = np.random.default_rng(seed)
+    df = series(n, dti=dti)
+    df["ti"] = 1500.0 + rng.normal(0, natural, n)   # natural scatter >> dTi
+    return df
+
+
+def test_v2_scale_ignores_natural_wandering_that_v1_flags():
+    df = _wandering()
+    v1, _, _ = detect(df, Stage3Config(scale="dti"), mlt=flat_mlt(df))
+    v2, _, _ = detect(df, Stage3Config(scale="dti_plus_local"), mlt=flat_mlt(df))
+    assert len(v1) >= 10 and len(v2) <= 2
+
+
+def test_v2_scale_still_finds_large_enhancement():
+    df = _wandering()
+    df.loc[200:202, "ti"] = 3000.0
+    v2, _, _ = detect(df, Stage3Config(scale="dti_plus_local"), mlt=flat_mlt(df))
+    hit = v2[(v2.t_peak - df.t_mid[201]).abs() <= 900]
+    assert len(hit) == 1 and hit.excess_K.iloc[0] > 1000
+
+
+def test_v2_equals_v1_when_scatter_matches_dti():
+    df = series(dti=100.0)
+    df["ti"] = 1500.0 + np.random.default_rng(1).normal(0, 100.0, len(df))
+    df.loc[150, "ti"] = 2500.0
+    v1, _, _ = detect(df, Stage3Config(scale="dti"), mlt=flat_mlt(df))
+    v2, _, _ = detect(df, Stage3Config(scale="dti_plus_local"), mlt=flat_mlt(df))
+    assert 150 * 300 + T0 + 150 in set(v2.t_peak) and len(v2) <= len(v1)
+
+
+def test_unknown_scale_rejected():
+    df = series()
+    with pytest.raises(ValueError):
+        detect(df, Stage3Config(scale="nonsense"), mlt=flat_mlt(df))
