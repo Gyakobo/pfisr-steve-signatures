@@ -30,8 +30,8 @@ def main(argv=None):
     fin = xl("excel_files/data_for_armeet.xlsx")
     names = [n.strip() for n in open(api / "inputfile.txt") if n.strip()]
     sw = pd.concat([xl(f"SWARM_Data/Harsh_files_SWARM_{s}/swarm_{s}_2014-2017.xlsx") for s in "ABC"])
-    sw_t = sw["Timestamp"].astype("int64") // 10**6 if sw["Timestamp"].dtype.kind == "M" else None
-    sw = sw.assign(t_utc=sw_t)
+    # naive Swarm timestamps read as UTC, in seconds, whatever the datetime resolution
+    sw = sw.assign(t_utc=(pd.to_datetime(sw["Timestamp"]) - pd.Timestamp("1970-01-01")) // pd.Timedelta(seconds=1))
 
     def swarm_offsets(f):
         # Swarm records are identified by their Te value (copied verbatim into the filtered table)

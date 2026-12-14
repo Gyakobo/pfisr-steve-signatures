@@ -1,0 +1,5 @@
+# Neural model (experiments 13-15). Install PyTorch for your GPU first, e.g. for CUDA 12.1:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+# then:
+-r requirements.txt
+torch>=2.2

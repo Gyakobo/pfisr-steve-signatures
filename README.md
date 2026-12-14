@@ -71,6 +71,11 @@ python experiments/09_z_diagnostics.py       # sample-level z distribution, dips
 python experiments/10_stage7_confirmatory.py --unlock-holdout  # pre-registered 2016 test, run once
 python experiments/11_rates_by_product.py    # exploratory: rate by integration and product
 python experiments/12_isolation_forest.py    # Isolation Forest vs detector, same alarm budget
+
+# neural model (see requirements-ml.txt for the GPU build of PyTorch)
+python experiments/13_build_windows.py       # 2 h windows, 10 channels, all years
+python experiments/14_train_ssl.py           # self-supervised model: train 2014, validate 2015
+python experiments/15_train_classifier.py --labels data/labels/steve_events.csv  # once labels exist
 ```
 
 ## Data
