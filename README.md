@@ -20,6 +20,22 @@ Which radar signatures mark STEVE/SAID conditions over Poker Flat? A reproducibl
 
 **How to read it.** Panel (a) reproduces the shape the original analysis saw: about 0.5–0.7 "events" per observed hour at night, more after midnight, almost none at noon. But at that rate nearly every night has several, which is what a threshold set per file produces in noisier nightside data, not what a rare phenomenon looks like. With fits screened and the score tied to measurement error and local scatter (b), the rate falls about 30-fold, the post-midnight excess is no longer distinguishable, and a modest peak appears near 19 MLT. The network (c), which knows nothing of thresholds, puts its most unusual windows on the nightside: 1.7–2.7% of windows at 0–5 MLT and up to 2.5% near 23 MLT, against 0.4% or less around noon. That nightside preference is consistent with auroral and subauroral activity, but the network was not trained to recognise STEVE, and campaign observing (run on active nights) may contribute.
 
+### The same results in the poster's layout
+
+These redraw the 2023 CEDAR poster's Figure 7 (each candidate by MLT, then counts per 3 h of MLT) for each method, over all three years, 2014–2016. As on the poster, a 275 km candidate counts only when the 240 km gate has one in the same file within 30 min. Unlike the poster, there is no Swarm filter: those selections came from the original repository, which this analysis does not use. Counts are raw, not divided by observing time; the rates are in the figure above.
+
+![Original method in the poster's layout](docs/figures/poster_mlt_original.png)
+
+*The original method, rerun on fresh data: 2,511 peaks at 275 km confirmed at 240 km. The log scale is needed because 30 peaks exceed 20,000 K and one reaches 10¹³ K, values no ionosphere produces. The poster's Figure 7 showed 189 after the Swarm filter.*
+
+![Corrected detector in the poster's layout](docs/figures/poster_mlt_corrected.png)
+
+*The corrected detector (version 2): 40 events at 275 km confirmed at 240 km (38 in 2014–2015, 2 in 2016). Still nightside-weighted, with no events at 15–18 MLT.*
+
+![Neural network in the poster's layout](docs/figures/poster_mlt_network.png)
+
+*The neural network: the 201 windows in the top 1% of the adjusted anomaly score (threshold set on 2014–2015), merged into 92 episodes where windows overlap, each drawn at its highest-scoring window. The score uses both altitudes at once, so no separate 240 km check applies. 69 of 92 episodes fall at 18–6 MLT, 7 at 12–18. These are unusual periods, not identified STEVE events.*
+
 ## 2. The neural network
 
 A **masked autoencoder**: a 1D convolutional network that sees a 2-hour window of PFISR data with 30% of its 5-minute bins hidden, and learns to fill them in. Trained this way on unlabelled data, it learns what ordinary behaviour looks like. Windows it reconstructs badly are unusual (the *anomaly score*), and its internal summary of each window (a 32-number *embedding*) is the input for a future STEVE classifier.
@@ -153,6 +169,7 @@ python experiments/14_train_ssl.py           # self-supervised model: 2014-2015 
 python experiments/15_train_classifier.py --labels data/labels/steve_events.csv  # once labels exist
 python experiments/16_kp_check.py            # anomaly score vs GFZ Kp index
 python experiments/17_readme_figures.py      # README figures and model parameter table
+python experiments/18_poster_mlt_figures.py  # the poster's MLT layout for each method
 ```
 
 ## Data
