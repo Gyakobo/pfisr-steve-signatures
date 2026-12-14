@@ -1,0 +1,31 @@
+tensor,shape,parameters,kind
+inp.weight,64 x 32 x 1,2048,convolution kernel
+inp.bias,64,64,bias
+enc.0.conv.weight,64 x 64 x 3,12288,convolution kernel
+enc.0.conv.bias,64,64,bias
+enc.0.norm.weight,64,64,group-norm scale
+enc.0.norm.bias,64,64,group-norm shift
+enc.1.conv.weight,64 x 64 x 3,12288,convolution kernel
+enc.1.conv.bias,64,64,bias
+enc.1.norm.weight,64,64,group-norm scale
+enc.1.norm.bias,64,64,group-norm shift
+enc.2.conv.weight,64 x 64 x 3,12288,convolution kernel
+enc.2.conv.bias,64,64,bias
+enc.2.norm.weight,64,64,group-norm scale
+enc.2.norm.bias,64,64,group-norm shift
+enc.3.conv.weight,64 x 64 x 3,12288,convolution kernel
+enc.3.conv.bias,64,64,bias
+enc.3.norm.weight,64,64,group-norm scale
+enc.3.norm.bias,64,64,group-norm shift
+to_emb.weight,32 x 64,2048,linear weight matrix
+to_emb.bias,32,32,bias
+dec.0.conv.weight,64 x 64 x 3,12288,convolution kernel
+dec.0.conv.bias,64,64,bias
+dec.0.norm.weight,64,64,group-norm scale
+dec.0.norm.bias,64,64,group-norm shift
+dec.1.conv.weight,64 x 64 x 3,12288,convolution kernel
+dec.1.conv.bias,64,64,bias
+dec.1.norm.weight,64,64,group-norm scale
+dec.1.norm.bias,64,64,group-norm shift
+dec.2.weight,16 x 64 x 1,1024,convolution kernel
+dec.2.bias,16,16,bias
