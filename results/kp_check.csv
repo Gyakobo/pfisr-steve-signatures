@@ -1,0 +1,4 @@
+split,windows,score,spearman_score_vs_kp,median_kp_top1pct,median_kp_all,windows_kp_ge5,auc_score_for_kp_ge5
+test,10349,anomaly_adj,0.3230879842212748,3.333,2.0,330,0.756728579335626
+train,12124,anomaly_adj,0.2775999826325731,2.667,1.667,367,0.8152573723254671
+val,3207,anomaly_adj,0.3663205423633765,2.667,2.0,119,0.8367698763443201
