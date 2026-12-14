@@ -68,6 +68,7 @@ python experiments/06_stage3_sectors.py  # sector rates, bootstrap, MLT figure
 python experiments/07_stage4_sensitivity.py  # one-at-a-time threshold sensitivity
 python experiments/08_stage4_injection.py    # injection-recovery, false-alarm rate
 python experiments/09_z_diagnostics.py       # sample-level z distribution, dips vs rises
+python experiments/10_stage7_confirmatory.py --unlock-holdout  # pre-registered 2016 test, run once
 ```
 
 ## Data
