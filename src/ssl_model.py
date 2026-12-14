@@ -59,28 +59,36 @@ def normalise(X, stats=None):
     return np.clip(Xn, -20, 20), obs.astype(np.float32), stats
 
 
-def hide_bins(obs, frac, gen):
-    """Hide a random fraction of time bins (all channels together). Returns (seen, hidden) masks."""
-    b, t, _ = obs.shape
+def hide_bins(obs, frac, gen, n_cond=0):
+    """Hide a random fraction of time bins (all data channels together). Returns (seen, hidden).
+
+    The last `n_cond` channels are conditioning inputs (observing mode, product):
+    always visible, never hidden, never scored.
+    """
+    b, t, c = obs.shape
     hide = (torch.rand(b, t, 1, generator=gen, device=obs.device) < frac).float()
+    if n_cond:
+        keep = torch.ones(1, 1, c, device=obs.device)
+        keep[..., c - n_cond:] = 0
+        hide = hide * keep
     return obs * (1 - hide), obs * hide
 
 
-def masked_loss(model, x, obs, frac, gen):
-    seen, hidden = hide_bins(obs, frac, gen)
+def masked_loss(model, x, obs, frac, gen, n_cond=0):
+    seen, hidden = hide_bins(obs, frac, gen, n_cond)
     pred = model(x, seen)
     n = hidden.sum().clamp(min=1)
     return (((pred - x) ** 2) * hidden).sum() / n
 
 
 @torch.no_grad()
-def anomaly_scores(model, x, obs, frac, repeats, seed):
+def anomaly_scores(model, x, obs, frac, repeats, seed, n_cond=0):
     """Mean reconstruction error over `repeats` random hidings, per window."""
     gen = torch.Generator(device=x.device).manual_seed(seed)
     err = torch.zeros(x.shape[0], device=x.device)
     cnt = torch.zeros(x.shape[0], device=x.device)
     for _ in range(repeats):
-        seen, hidden = hide_bins(obs, frac, gen)
+        seen, hidden = hide_bins(obs, frac, gen, n_cond)
         pred = model(x, seen)
         err += (((pred - x) ** 2) * hidden).sum(dim=(1, 2))
         cnt += hidden.sum(dim=(1, 2))

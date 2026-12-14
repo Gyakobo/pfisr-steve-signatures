@@ -55,3 +55,12 @@ def test_model_trains_and_scores():
     s = anomaly_scores(m, x, o, 0.3, repeats=2, seed=0)
     assert s.shape == (64,) and np.isfinite(s).all()
     assert m.embed(x, o).shape == (64, 8)
+
+
+def test_conditioning_channels_never_hidden():
+    torch = pytest.importorskip("torch")
+    from ssl_model import hide_bins
+    obs = torch.ones(50, WINDOW_BINS, 7)
+    seen, hidden = hide_bins(obs, 0.5, torch.Generator().manual_seed(0), n_cond=3)
+    assert hidden[..., -3:].sum() == 0 and (seen[..., -3:] == 1).all()
+    assert hidden[..., :4].sum() > 0
