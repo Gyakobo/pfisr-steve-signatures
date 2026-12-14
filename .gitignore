@@ -6,3 +6,4 @@ legacy/
 data/raw/
 data/processed/
 *.part
+data/external/

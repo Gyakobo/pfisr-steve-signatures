@@ -76,6 +76,7 @@ python experiments/12_isolation_forest.py    # Isolation Forest vs detector, sam
 python experiments/13_build_windows.py       # 2 h windows, 10 channels, all years
 python experiments/14_train_ssl.py           # self-supervised model: train 2014, validate 2015
 python experiments/15_train_classifier.py --labels data/labels/steve_events.csv  # once labels exist
+python experiments/16_kp_check.py            # anomaly score vs GFZ Kp index
 ```
 
 ## Data
@@ -84,6 +85,7 @@ All inputs are downloaded again from the archives. The spreadsheets in the origi
 
 - PFISR long-pulse fitted files: SRI International / AMISR ([data.amisr.com](https://data.amisr.com)), also via the [Madrigal database](https://isr.sri.com/madrigal/). PFISR is operated by SRI International for the NSF.
 - Swarm: ESA. SuperDARN: the SuperDARN network (acknowledgement text to be added with the data).
+- Kp index: GFZ Potsdam, CC BY 4.0 (Matzka et al., 2021, Space Weather, doi:10.1029/2020SW002641).
 
 ## License
 
