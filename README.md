@@ -70,6 +70,7 @@ python experiments/08_stage4_injection.py    # injection-recovery, false-alarm r
 python experiments/09_z_diagnostics.py       # sample-level z distribution, dips vs rises
 python experiments/10_stage7_confirmatory.py --unlock-holdout  # pre-registered 2016 test, run once
 python experiments/11_rates_by_product.py    # exploratory: rate by integration and product
+python experiments/12_isolation_forest.py    # Isolation Forest vs detector, same alarm budget
 ```
 
 ## Data
