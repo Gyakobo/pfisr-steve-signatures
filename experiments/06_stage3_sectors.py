@@ -6,7 +6,9 @@ Reads results/stage3_events_*km.csv, stage3_exposure_*km.csv and
 stage3_rate_by_mlt.csv. Writes results/stage3_rate_by_mlt_sector.csv (rates by
 6 h sector, 95% intervals from resampling whole files, which keeps events from
 one experiment together), results/stage3_sector_ratios.csv (post- / pre-midnight
-rate ratio) and results/stage3_rate_by_mlt.png.
+rate ratio), results/stage3_stratified_ratios.csv (post/pre-midnight and
+night/day ratios, crude and Mantel-Haenszel stratified by integration time) and
+results/stage3_rate_by_mlt.png.
 """
 from pathlib import Path
 
@@ -82,7 +84,7 @@ def figure():
         b.step(np.r_[r.mlt_hour - 0.5, 23.5], np.r_[r.observed_hours, r.observed_hours.iloc[-1]],
                where="post", color=s["color"], lw=1.2, ls=s["ls"])
     a.set_ylabel("Events per observed hour")
-    a.set_ylim(0, max(0.135, rate.rate_hi95.max() * 1.15))
+    a.set_ylim(0, rate.rate_hi95.max() * 1.25)
     a.set_title("Ti-enhancement rate by magnetic local time, 2014-2015")
     a.text(2.5, a.get_ylim()[1] * 0.95, "post-midnight\n(0-6 MLT)", ha="center", va="top", fontsize=8, color="#6B6B6B")
     a.legend(loc="upper right", ncol=2, handletextpad=0.3, columnspacing=1.0)
@@ -96,6 +98,66 @@ def figure():
     plt.close(fig)
 
 
+CONTRASTS = {"post_over_pre_midnight": (list(range(0, 6)), list(range(18, 24))),
+             "night_over_day": (list(range(18, 24)) + list(range(0, 6)), list(range(6, 18)))}
+
+
+def integration(name):
+    return name.split("_lp_")[1].split("-")[0].split(".")[0]
+
+
+def mh_ratio(E, H, strata, num, den):
+    """Mantel-Haenszel rate ratio of sector `num` to sector `den`, pooled over strata.
+
+    E, H: events and observed hours, files x 24 MLT hours; strata: label per file.
+    RR = sum_s(e1 h0 / T) / sum_s(e0 h1 / T), with T = h0 + h1 in stratum s.
+    """
+    top = bot = 0.0
+    for st in np.unique(strata):
+        m = strata == st
+        e1, e0 = E[m][:, num].sum(), E[m][:, den].sum()
+        h1, h0 = H[m][:, num].sum(), H[m][:, den].sum()
+        T = h0 + h1
+        if T > 0:
+            top += e1 * h0 / T
+            bot += e0 * h1 / T
+    return top / bot if bot > 0 else np.nan
+
+
+def stratified_table(alt, rng):
+    """Sector contrasts crude and stratified by integration time (1, 3, 5 min).
+
+    Fast modes are run mostly in campaigns, which observers start when activity is
+    high, and make up a larger share of nightside hours; stratifying compares like
+    with like. Intervals: whole-file bootstrap.
+    """
+    ev = pd.read_csv(RES / f"stage3_events_{alt}km.csv")
+    ex = pd.read_csv(RES / f"stage3_exposure_{alt}km.csv")
+    files = ex.file.unique()
+    strata = np.array([integration(f) for f in files])
+    ev["h"] = np.floor(ev.mlt_peak).astype(int)
+    E = pd.crosstab(ev.file, ev.h).reindex(index=files, columns=range(24), fill_value=0).to_numpy()
+    H = (ex.pivot_table(index="file", columns="mlt_hour", values="hours", aggfunc="sum")
+         .reindex(index=files, columns=range(24)).fillna(0).to_numpy())
+    one = np.zeros(len(files), dtype=int)
+    rows = []
+    for name, (num, den) in CONTRASTS.items():
+        for kind, st in (("crude", one), ("by_integration", strata)):
+            est = mh_ratio(E, H, st, num, den)
+            boot = []
+            for _ in range(N_BOOT):
+                i = rng.integers(0, len(files), len(files))
+                boot.append(mh_ratio(E[i], H[i], st[i], num, den))
+            rows.append({"altitude_target_km": alt, "contrast": name, "adjustment": kind, "ratio": est,
+                         "boot_lo95": np.nanquantile(boot, 0.025), "boot_hi95": np.nanquantile(boot, 0.975)})
+        for it in sorted(np.unique(strata)):
+            m = strata == it
+            rows.append({"altitude_target_km": alt, "contrast": name, "adjustment": f"only_{it}",
+                         "ratio": mh_ratio(E[m], H[m], one[m], num, den),
+                         "events": int(E[m].sum()), "observed_hours": round(float(H[m].sum()), 1)})
+    return rows
+
+
 def main():
     rng = np.random.default_rng(SEED)
     rows, ratios = [], []
@@ -105,6 +167,9 @@ def main():
         ratios.append(q)
     pd.DataFrame(rows).to_csv(RES / "stage3_rate_by_mlt_sector.csv", index=False)
     pd.DataFrame(ratios).to_csv(RES / "stage3_sector_ratios.csv", index=False)
+    strat = pd.DataFrame([r for alt in (240, 275) for r in stratified_table(alt, rng)])
+    strat.to_csv(RES / "stage3_stratified_ratios.csv", index=False)
+    print(strat.round(3).to_string(index=False))
     print(pd.DataFrame(rows).round(4).to_string(index=False))
     print(pd.DataFrame(ratios).round(3).to_string(index=False))
     figure()
