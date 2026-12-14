@@ -6,6 +6,8 @@ baseline_window_h: 2.0
 max_rel_err: 0.5
 merge_gap_min: 30
 min_valid_samples: 30
+scale: dti_plus_local
+scatter_window_h: 2.0
 ti_max_K: 20000
 ti_min_K: 0
 years:
