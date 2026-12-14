@@ -1,0 +1,5 @@
+method,found_only_by_method,found_only_by_detector,injections
+A: z_v2,60,6,23010
+B: z_v1 + dTi,418,4169,23010
+C: z_v2 + Te + Ne,357,4564,23010
+D: raw residuals + dTi + Te/Ti,375,4756,23010
