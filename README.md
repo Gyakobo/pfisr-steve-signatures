@@ -62,6 +62,23 @@ flowchart LR
 | Decoder, 2 blocks + output | 2 conv kernels (64 x 64 x 3) + 1 (16 x 64 x 1) | 26,000 |
 | **Total** | **9 weight matrices**, plus 9 bias vectors and 6 GroupNorm scale/shift pairs | **80,112** |
 
+**The weights as pictures.** Each heatmap is one weight matrix: red positive, blue negative, white near zero. Each convolution kernel is drawn as three 64 × 64 tiles, one per time step it reads (earlier, same, later, spaced by its dilation).
+
+![All nine weight matrices of the trained network](docs/figures/nn_weight_matrices.png)
+
+*The nine weight matrices of the trained model (models/ssl_mae.pt), with parameter counts in brackets. Colour scale ±0.25 for the top row and ±0.12 for the convolution blocks (1.3% of their weights lie beyond it).*
+
+Trained weights of a network this size look like noise to the eye; the structure is in how they differ from where they started. The training seed lets the starting weights be rebuilt exactly, so the summary below measures what training changed.
+
+![What training changed in each layer](docs/figures/nn_weight_summary.png)
+
+*(a) Relative change from the starting weights, per layer. (b) Size of the input layer's weights for each input channel (the value weights; the seen-mask weights are not shown). (c) Mean absolute weight for each time step of each convolution block.*
+
+- **The encoder and decoder blocks did the learning** (weights moved 62–79% from their start); the input and output layers moved about a third.
+- **The input layer leans on electron density and Te/Ti** at both gates more than on Ti itself (b).
+- **Each block weighs the same time step most**, with its neighbours close behind (c): it reads short-range context rather than ignoring it.
+- **Two parts never trained**, by design of the loss rather than by error in training. The settings rows of the output layer are never scored, since those channels are never hidden. More important, the **embedding layer is bit-identical to its random start**: the reconstruction loss does not pass through it, so it never received a gradient. The 32-number embedding is therefore a fixed random projection of the encoder's (trained) time-averaged features. This does not affect the anomaly score or any result above, but before the STEVE classifier is trained the embedding should be the encoder's 64 averaged features themselves.
+
 **Training.** AdamW (learning rate 0.001, cosine schedule), batch 256, 40 epochs, on an NVIDIA RTX 3070 Ti. 2014–2015 windows are split by night: 80% train (12,124 windows), 20% of nights held out (3,207). 2016 (10,349 windows) is scored only, never used for fitting or model choice. Kept: the epoch with the lowest held-out loss.
 
 ![Training curve and anomaly score versus Kp](docs/figures/model_training_kp.png)
@@ -170,6 +187,7 @@ python experiments/15_train_classifier.py --labels data/labels/steve_events.csv 
 python experiments/16_kp_check.py            # anomaly score vs GFZ Kp index
 python experiments/17_readme_figures.py      # README figures and model parameter table
 python experiments/18_poster_mlt_figures.py  # the poster's MLT layout for each method
+python experiments/19_weight_figures.py       # weight heatmaps and what training changed
 ```
 
 ## Data
