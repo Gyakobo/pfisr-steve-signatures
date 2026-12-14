@@ -1,0 +1,5 @@
+test,altitude_target_km,role,ratio,boot_lo95,boot_hi95,verdict,files_used,files_in_year,events_num,hours_num,events_den,hours_den,strata,commit
+post_over_pre_midnight,240,primary,1.648752324523673,0.0,4.028611180315146,inconclusive,421,440,2,1074.4,1,1068.0,"1min,5min",b7b7f5a400eaedf1b0ff5a917ac9973963ce5b0d
+post_over_pre_midnight,275,secondary,0.23551902411760361,0.0,1.3705751495337133,no strong excess (upper bound < 2),404,440,1,1077.5,3,1048.5,"1min,5min",b7b7f5a400eaedf1b0ff5a917ac9973963ce5b0d
+night_over_day,240,secondary,1.5715854117733543,0.0,6.9385458821249335,inconclusive,421,440,3,2142.5,2,3359.9,"1min,5min",b7b7f5a400eaedf1b0ff5a917ac9973963ce5b0d
+night_over_day,275,secondary,2.2567347903993284,0.0,8.445610182197454,inconclusive,404,440,4,2125.9,2,3313.9,"1min,5min",b7b7f5a400eaedf1b0ff5a917ac9973963ce5b0d
